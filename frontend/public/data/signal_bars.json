@@ -2207,2228 +2207,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 183.55,
-      "high": 183.58,
-      "low": 181.69,
-      "close": 181.72,
-      "volume": 1440275,
-      "vwap": 182.42
-    }
-  ],
-  "ABM": [
-    {
-      "timestamp": "2025-12-11",
-      "open": 46.06,
-      "high": 47.19,
-      "low": 46.06,
-      "close": 47.08,
-      "volume": 577858,
-      "vwap": 46.84
-    },
-    {
-      "timestamp": "2025-12-12",
-      "open": 47.13,
-      "high": 47.28,
-      "low": 46.31,
-      "close": 46.64,
-      "volume": 424719,
-      "vwap": 46.67
-    },
-    {
-      "timestamp": "2025-12-15",
-      "open": 47.16,
-      "high": 47.58,
-      "low": 46.48,
-      "close": 47.18,
-      "volume": 660052,
-      "vwap": 47.04
-    },
-    {
-      "timestamp": "2025-12-16",
-      "open": 47.31,
-      "high": 47.31,
-      "low": 45.73,
-      "close": 45.74,
-      "volume": 1416875,
-      "vwap": 46.3
-    },
-    {
-      "timestamp": "2025-12-17",
-      "open": 47.78,
-      "high": 50.12,
-      "low": 46.6,
-      "close": 48.25,
-      "volume": 1841824,
-      "vwap": 47.89
-    },
-    {
-      "timestamp": "2025-12-18",
-      "open": 47.09,
-      "high": 47.67,
-      "low": 42.16,
-      "close": 43.47,
-      "volume": 2631419,
-      "vwap": 43.95
-    },
-    {
-      "timestamp": "2025-12-19",
-      "open": 43.08,
-      "high": 43.4,
-      "low": 41.55,
-      "close": 42.17,
-      "volume": 2589601,
-      "vwap": 42.25
-    },
-    {
-      "timestamp": "2025-12-22",
-      "open": 42.68,
-      "high": 42.68,
-      "low": 41.62,
-      "close": 42.21,
-      "volume": 1071956,
-      "vwap": 42.08
-    },
-    {
-      "timestamp": "2025-12-23",
-      "open": 42.05,
-      "high": 42.23,
-      "low": 41.42,
-      "close": 41.75,
-      "volume": 642610,
-      "vwap": 41.76
-    },
-    {
-      "timestamp": "2025-12-24",
-      "open": 41.75,
-      "high": 42.27,
-      "low": 41.73,
-      "close": 42.17,
-      "volume": 254645,
-      "vwap": 42.09
-    },
-    {
-      "timestamp": "2025-12-26",
-      "open": 42.04,
-      "high": 42.78,
-      "low": 41.96,
-      "close": 42.67,
-      "volume": 589762,
-      "vwap": 42.52
-    },
-    {
-      "timestamp": "2025-12-29",
-      "open": 42.67,
-      "high": 43.19,
-      "low": 42.49,
-      "close": 42.9,
-      "volume": 667864,
-      "vwap": 42.81
-    },
-    {
-      "timestamp": "2025-12-30",
-      "open": 42.71,
-      "high": 43.06,
-      "low": 42.41,
-      "close": 42.7,
-      "volume": 557172,
-      "vwap": 42.73
-    },
-    {
-      "timestamp": "2025-12-31",
-      "open": 42.7,
-      "high": 42.93,
-      "low": 42.24,
-      "close": 42.3,
-      "volume": 595397,
-      "vwap": 42.46
-    },
-    {
-      "timestamp": "2026-01-02",
-      "open": 42.3,
-      "high": 42.92,
-      "low": 42.05,
-      "close": 42.68,
-      "volume": 567163,
-      "vwap": 42.62
-    },
-    {
-      "timestamp": "2026-01-05",
-      "open": 42.41,
-      "high": 43.87,
-      "low": 42.41,
-      "close": 43.61,
-      "volume": 804213,
-      "vwap": 43.59
-    },
-    {
-      "timestamp": "2026-01-06",
-      "open": 43.59,
-      "high": 44.07,
-      "low": 43.14,
-      "close": 43.79,
-      "volume": 697704,
-      "vwap": 43.6
-    },
-    {
-      "timestamp": "2026-01-07",
-      "open": 43.8,
-      "high": 44.14,
-      "low": 43.27,
-      "close": 43.41,
-      "volume": 617010,
-      "vwap": 43.48
-    },
-    {
-      "timestamp": "2026-01-08",
-      "open": 43.41,
-      "high": 44.22,
-      "low": 43.38,
-      "close": 44.02,
-      "volume": 654231,
-      "vwap": 43.9
-    },
-    {
-      "timestamp": "2026-01-09",
-      "open": 44.02,
-      "high": 44.71,
-      "low": 43.93,
-      "close": 44.69,
-      "volume": 563118,
-      "vwap": 44.54
-    },
-    {
-      "timestamp": "2026-01-12",
-      "open": 44.48,
-      "high": 44.87,
-      "low": 44.2,
-      "close": 44.48,
-      "volume": 641938,
-      "vwap": 44.54
-    },
-    {
-      "timestamp": "2026-01-13",
-      "open": 44.25,
-      "high": 44.61,
-      "low": 43.76,
-      "close": 44.27,
-      "volume": 714466,
-      "vwap": 44.22
-    },
-    {
-      "timestamp": "2026-01-14",
-      "open": 43.98,
-      "high": 44.7,
-      "low": 43.74,
-      "close": 43.98,
-      "volume": 778818,
-      "vwap": 44.01
-    },
-    {
-      "timestamp": "2026-01-15",
-      "open": 44.13,
-      "high": 45.33,
-      "low": 43.98,
-      "close": 45.04,
-      "volume": 756937,
-      "vwap": 44.98
-    },
-    {
-      "timestamp": "2026-01-16",
-      "open": 44.73,
-      "high": 45.35,
-      "low": 44.6,
-      "close": 45.26,
-      "volume": 787893,
-      "vwap": 45.12
-    },
-    {
-      "timestamp": "2026-01-20",
-      "open": 44.76,
-      "high": 45.85,
-      "low": 44.6,
-      "close": 45.44,
-      "volume": 951435,
-      "vwap": 45.41
-    },
-    {
-      "timestamp": "2026-01-21",
-      "open": 44.69,
-      "high": 46.13,
-      "low": 44.69,
-      "close": 45.83,
-      "volume": 1170296,
-      "vwap": 45.54
-    },
-    {
-      "timestamp": "2026-01-22",
-      "open": 45.86,
-      "high": 46.48,
-      "low": 45.86,
-      "close": 46.37,
-      "volume": 504322,
-      "vwap": 46.3
-    },
-    {
-      "timestamp": "2026-01-23",
-      "open": 46.37,
-      "high": 46.6,
-      "low": 45.08,
-      "close": 45.37,
-      "volume": 738043,
-      "vwap": 45.6
-    },
-    {
-      "timestamp": "2026-01-26",
-      "open": 45.66,
-      "high": 45.94,
-      "low": 45.29,
-      "close": 45.61,
-      "volume": 592888,
-      "vwap": 45.6
-    },
-    {
-      "timestamp": "2026-01-27",
-      "open": 45.42,
-      "high": 45.49,
-      "low": 45.08,
-      "close": 45.39,
-      "volume": 561368,
-      "vwap": 45.36
-    },
-    {
-      "timestamp": "2026-01-28",
-      "open": 45.43,
-      "high": 45.45,
-      "low": 44.59,
-      "close": 44.79,
-      "volume": 663026,
-      "vwap": 44.93
-    },
-    {
-      "timestamp": "2026-01-29",
-      "open": 45.06,
-      "high": 45.79,
-      "low": 44.72,
-      "close": 45.77,
-      "volume": 705195,
-      "vwap": 45.47
-    },
-    {
-      "timestamp": "2026-01-30",
-      "open": 45.56,
-      "high": 46.09,
-      "low": 45.22,
-      "close": 46.04,
-      "volume": 697801,
-      "vwap": 45.8
-    },
-    {
-      "timestamp": "2026-02-02",
-      "open": 46.01,
-      "high": 46.51,
-      "low": 45.69,
-      "close": 46.37,
-      "volume": 618238,
-      "vwap": 46.24
-    },
-    {
-      "timestamp": "2026-02-03",
-      "open": 46.15,
-      "high": 46.7,
-      "low": 45.25,
-      "close": 45.65,
-      "volume": 670448,
-      "vwap": 45.66
-    },
-    {
-      "timestamp": "2026-02-04",
-      "open": 46.0,
-      "high": 47.01,
-      "low": 45.8,
-      "close": 46.62,
-      "volume": 447297,
-      "vwap": 46.66
-    },
-    {
-      "timestamp": "2026-02-05",
-      "open": 46.86,
-      "high": 47.27,
-      "low": 46.5,
-      "close": 47.12,
-      "volume": 425979,
-      "vwap": 47.01
-    },
-    {
-      "timestamp": "2026-02-06",
-      "open": 47.3,
-      "high": 47.88,
-      "low": 47.02,
-      "close": 47.56,
-      "volume": 464387,
-      "vwap": 47.56
-    },
-    {
-      "timestamp": "2026-02-09",
-      "open": 47.18,
-      "high": 47.71,
-      "low": 46.68,
-      "close": 46.77,
-      "volume": 400454,
-      "vwap": 46.95
-    },
-    {
-      "timestamp": "2026-02-10",
-      "open": 46.81,
-      "high": 47.24,
-      "low": 46.72,
-      "close": 47.2,
-      "volume": 380633,
-      "vwap": 47.1
-    },
-    {
-      "timestamp": "2026-02-11",
-      "open": 47.31,
-      "high": 47.44,
-      "low": 46.54,
-      "close": 46.75,
-      "volume": 338285,
-      "vwap": 46.89
-    },
-    {
-      "timestamp": "2026-02-12",
-      "open": 46.64,
-      "high": 46.74,
-      "low": 42.59,
-      "close": 43.44,
-      "volume": 657124,
-      "vwap": 43.77
-    },
-    {
-      "timestamp": "2026-02-13",
-      "open": 43.77,
-      "high": 44.82,
-      "low": 43.41,
-      "close": 44.51,
-      "volume": 402682,
-      "vwap": 44.37
-    },
-    {
-      "timestamp": "2026-02-17",
-      "open": 44.75,
-      "high": 44.78,
-      "low": 44.11,
-      "close": 44.29,
-      "volume": 397471,
-      "vwap": 44.38
-    },
-    {
-      "timestamp": "2026-02-18",
-      "open": 44.43,
-      "high": 45.4,
-      "low": 44.43,
-      "close": 45.08,
-      "volume": 414042,
-      "vwap": 45.03
-    },
-    {
-      "timestamp": "2026-02-19",
-      "open": 44.79,
-      "high": 45.64,
-      "low": 44.79,
-      "close": 45.59,
-      "volume": 354976,
-      "vwap": 45.48
-    },
-    {
-      "timestamp": "2026-02-20",
-      "open": 45.65,
-      "high": 46.14,
-      "low": 45.07,
-      "close": 45.55,
-      "volume": 449715,
-      "vwap": 45.6
-    },
-    {
-      "timestamp": "2026-02-23",
-      "open": 45.3,
-      "high": 45.68,
-      "low": 44.01,
-      "close": 44.13,
-      "volume": 454756,
-      "vwap": 44.4
-    },
-    {
-      "timestamp": "2026-02-24",
-      "open": 44.21,
-      "high": 45.27,
-      "low": 43.87,
-      "close": 43.96,
-      "volume": 417286,
-      "vwap": 44.27
-    },
-    {
-      "timestamp": "2026-02-25",
-      "open": 44.09,
-      "high": 44.1,
-      "low": 42.98,
-      "close": 43.78,
-      "volume": 674717,
-      "vwap": 43.53
-    },
-    {
-      "timestamp": "2026-02-26",
-      "open": 44.17,
-      "high": 44.84,
-      "low": 43.97,
-      "close": 44.78,
-      "volume": 315324,
-      "vwap": 44.56
-    },
-    {
-      "timestamp": "2026-02-27",
-      "open": 44.6,
-      "high": 44.6,
-      "low": 43.01,
-      "close": 44.5,
-      "volume": 531831,
-      "vwap": 44.24
-    },
-    {
-      "timestamp": "2026-03-02",
-      "open": 44.05,
-      "high": 44.92,
-      "low": 43.51,
-      "close": 44.71,
-      "volume": 367797,
-      "vwap": 44.62
-    },
-    {
-      "timestamp": "2026-03-03",
-      "open": 43.79,
-      "high": 44.49,
-      "low": 43.12,
-      "close": 44.24,
-      "volume": 389763,
-      "vwap": 44.06
-    },
-    {
-      "timestamp": "2026-03-04",
-      "open": 44.12,
-      "high": 44.42,
-      "low": 43.7,
-      "close": 44.05,
-      "volume": 302784,
-      "vwap": 44.07
-    },
-    {
-      "timestamp": "2026-03-05",
-      "open": 43.57,
-      "high": 44.33,
-      "low": 43.38,
-      "close": 44.24,
-      "volume": 363295,
-      "vwap": 44.05
-    },
-    {
-      "timestamp": "2026-03-06",
-      "open": 43.76,
-      "high": 43.94,
-      "low": 42.98,
-      "close": 43.84,
-      "volume": 398909,
-      "vwap": 43.67
-    },
-    {
-      "timestamp": "2026-03-09",
-      "open": 42.85,
-      "high": 43.78,
-      "low": 42.33,
-      "close": 43.28,
-      "volume": 935077,
-      "vwap": 43.15
-    },
-    {
-      "timestamp": "2026-03-10",
-      "open": 41.82,
-      "high": 43.01,
-      "low": 39.12,
-      "close": 41.28,
-      "volume": 1394471,
-      "vwap": 41.18
-    },
-    {
-      "timestamp": "2026-03-11",
-      "open": 41.48,
-      "high": 41.79,
-      "low": 40.82,
-      "close": 40.87,
-      "volume": 726541,
-      "vwap": 41.15
-    },
-    {
-      "timestamp": "2026-03-12",
-      "open": 40.52,
-      "high": 40.98,
-      "low": 38.58,
-      "close": 38.67,
-      "volume": 808820,
-      "vwap": 39.11
-    },
-    {
-      "timestamp": "2026-03-13",
-      "open": 39.02,
-      "high": 39.88,
-      "low": 38.27,
-      "close": 38.77,
-      "volume": 886227,
-      "vwap": 38.89
-    },
-    {
-      "timestamp": "2026-03-16",
-      "open": 39.17,
-      "high": 39.42,
-      "low": 38.23,
-      "close": 38.28,
-      "volume": 633946,
-      "vwap": 38.7
-    },
-    {
-      "timestamp": "2026-03-17",
-      "open": 38.76,
-      "high": 39.4,
-      "low": 38.15,
-      "close": 38.16,
-      "volume": 683137,
-      "vwap": 38.33
-    },
-    {
-      "timestamp": "2026-03-18",
-      "open": 37.96,
-      "high": 38.4,
-      "low": 37.43,
-      "close": 37.46,
-      "volume": 825297,
-      "vwap": 37.62
-    },
-    {
-      "timestamp": "2026-03-19",
-      "open": 37.29,
-      "high": 37.96,
-      "low": 37.14,
-      "close": 37.5,
-      "volume": 667633,
-      "vwap": 37.45
-    },
-    {
-      "timestamp": "2026-03-20",
-      "open": 37.63,
-      "high": 38.06,
-      "low": 36.96,
-      "close": 37.39,
-      "volume": 2195240,
-      "vwap": 37.39
-    },
-    {
-      "timestamp": "2026-03-23",
-      "open": 38.2,
-      "high": 38.76,
-      "low": 37.6,
-      "close": 38.23,
-      "volume": 811212,
-      "vwap": 38.25
-    },
-    {
-      "timestamp": "2026-03-24",
-      "open": 37.79,
-      "high": 38.31,
-      "low": 37.51,
-      "close": 38.0,
-      "volume": 510893,
-      "vwap": 38.04
-    },
-    {
-      "timestamp": "2026-03-25",
-      "open": 38.51,
-      "high": 38.78,
-      "low": 37.66,
-      "close": 38.52,
-      "volume": 648319,
-      "vwap": 38.36
-    },
-    {
-      "timestamp": "2026-03-26",
-      "open": 38.25,
-      "high": 38.87,
-      "low": 37.85,
-      "close": 38.22,
-      "volume": 767401,
-      "vwap": 38.26
-    },
-    {
-      "timestamp": "2026-03-27",
-      "open": 38.11,
-      "high": 38.11,
-      "low": 37.23,
-      "close": 37.49,
-      "volume": 705267,
-      "vwap": 37.52
-    },
-    {
-      "timestamp": "2026-03-30",
-      "open": 37.81,
-      "high": 38.22,
-      "low": 37.53,
-      "close": 37.88,
-      "volume": 654376,
-      "vwap": 37.88
-    },
-    {
-      "timestamp": "2026-03-31",
-      "open": 38.46,
-      "high": 38.89,
-      "low": 37.7,
-      "close": 38.52,
-      "volume": 665589,
-      "vwap": 38.4
-    },
-    {
-      "timestamp": "2026-04-01",
-      "open": 38.56,
-      "high": 39.29,
-      "low": 38.3,
-      "close": 38.7,
-      "volume": 583370,
-      "vwap": 38.82
-    },
-    {
-      "timestamp": "2026-04-02",
-      "open": 38.0,
-      "high": 38.73,
-      "low": 37.58,
-      "close": 38.72,
-      "volume": 725684,
-      "vwap": 38.43
-    },
-    {
-      "timestamp": "2026-04-06",
-      "open": 38.64,
-      "high": 38.69,
-      "low": 38.44,
-      "close": 38.57,
-      "volume": 290598,
-      "vwap": 38.56
-    },
-    {
-      "timestamp": "2026-04-07",
-      "open": 38.61,
-      "high": 38.78,
-      "low": 37.98,
-      "close": 38.3,
-      "volume": 534254,
-      "vwap": 38.32
-    },
-    {
-      "timestamp": "2026-04-08",
-      "open": 39.36,
-      "high": 39.77,
-      "low": 38.93,
-      "close": 39.05,
-      "volume": 532183,
-      "vwap": 39.1
-    },
-    {
-      "timestamp": "2026-04-09",
-      "open": 38.69,
-      "high": 39.58,
-      "low": 38.48,
-      "close": 39.45,
-      "volume": 421659,
-      "vwap": 39.25
-    },
-    {
-      "timestamp": "2026-04-10",
-      "open": 39.46,
-      "high": 39.46,
-      "low": 38.98,
-      "close": 39.23,
-      "volume": 313062,
-      "vwap": 39.21
-    },
-    {
-      "timestamp": "2026-04-13",
-      "open": 39.13,
-      "high": 39.55,
-      "low": 38.73,
-      "close": 39.52,
-      "volume": 377515,
-      "vwap": 39.37
-    },
-    {
-      "timestamp": "2026-04-14",
-      "open": 39.43,
-      "high": 39.89,
-      "low": 39.33,
-      "close": 39.63,
-      "volume": 436023,
-      "vwap": 39.65
-    },
-    {
-      "timestamp": "2026-04-15",
-      "open": 39.47,
-      "high": 39.92,
-      "low": 39.2,
-      "close": 39.73,
-      "volume": 421251,
-      "vwap": 39.71
-    },
-    {
-      "timestamp": "2026-04-16",
-      "open": 39.75,
-      "high": 40.06,
-      "low": 39.41,
-      "close": 39.49,
-      "volume": 293359,
-      "vwap": 39.55
-    },
-    {
-      "timestamp": "2026-04-17",
-      "open": 39.96,
-      "high": 40.94,
-      "low": 39.73,
-      "close": 40.35,
-      "volume": 578283,
-      "vwap": 40.37
-    },
-    {
-      "timestamp": "2026-04-20",
-      "open": 40.2,
-      "high": 40.64,
-      "low": 40.14,
-      "close": 40.34,
-      "volume": 291523,
-      "vwap": 40.4
-    },
-    {
-      "timestamp": "2026-04-21",
-      "open": 40.32,
-      "high": 40.82,
-      "low": 40.07,
-      "close": 40.26,
-      "volume": 562608,
-      "vwap": 40.34
-    },
-    {
-      "timestamp": "2026-04-22",
-      "open": 40.36,
-      "high": 40.59,
-      "low": 39.93,
-      "close": 40.3,
-      "volume": 374911,
-      "vwap": 40.22
-    },
-    {
-      "timestamp": "2026-04-23",
-      "open": 40.16,
-      "high": 40.62,
-      "low": 40.02,
-      "close": 40.51,
-      "volume": 360517,
-      "vwap": 40.46
-    },
-    {
-      "timestamp": "2026-04-24",
-      "open": 40.41,
-      "high": 40.67,
-      "low": 40.15,
-      "close": 40.16,
-      "volume": 487540,
-      "vwap": 40.32
-    },
-    {
-      "timestamp": "2026-04-27",
-      "open": 40.08,
-      "high": 40.9,
-      "low": 40.08,
-      "close": 40.11,
-      "volume": 424116,
-      "vwap": 40.3
-    },
-    {
-      "timestamp": "2026-04-28",
-      "open": 40.51,
-      "high": 40.8,
-      "low": 40.01,
-      "close": 40.44,
-      "volume": 359091,
-      "vwap": 40.48
-    },
-    {
-      "timestamp": "2026-04-29",
-      "open": 40.31,
-      "high": 40.45,
-      "low": 39.49,
-      "close": 39.78,
-      "volume": 331131,
-      "vwap": 39.77
-    },
-    {
-      "timestamp": "2026-04-30",
-      "open": 40.07,
-      "high": 41.19,
-      "low": 39.74,
-      "close": 40.8,
-      "volume": 500517,
-      "vwap": 40.77
-    },
-    {
-      "timestamp": "2026-05-01",
-      "open": 41.13,
-      "high": 41.39,
-      "low": 40.61,
-      "close": 40.99,
-      "volume": 330996,
-      "vwap": 40.93
-    },
-    {
-      "timestamp": "2026-05-04",
-      "open": 40.65,
-      "high": 41.1,
-      "low": 39.94,
-      "close": 40.16,
-      "volume": 422190,
-      "vwap": 40.25
-    },
-    {
-      "timestamp": "2026-05-05",
-      "open": 40.28,
-      "high": 40.92,
-      "low": 40.1,
-      "close": 40.7,
-      "volume": 298617,
-      "vwap": 40.66
-    },
-    {
-      "timestamp": "2026-05-06",
-      "open": 41.06,
-      "high": 41.24,
-      "low": 40.38,
-      "close": 40.64,
-      "volume": 347950,
-      "vwap": 40.82
-    },
-    {
-      "timestamp": "2026-05-07",
-      "open": 40.72,
-      "high": 41.16,
-      "low": 40.4,
-      "close": 40.76,
-      "volume": 311666,
-      "vwap": 40.82
-    },
-    {
-      "timestamp": "2026-05-08",
-      "open": 40.71,
-      "high": 40.71,
-      "low": 39.85,
-      "close": 40.2,
-      "volume": 382209,
-      "vwap": 40.2
-    },
-    {
-      "timestamp": "2026-05-11",
-      "open": 40.24,
-      "high": 40.37,
-      "low": 39.18,
-      "close": 39.39,
-      "volume": 370138,
-      "vwap": 39.45
-    },
-    {
-      "timestamp": "2026-05-12",
-      "open": 39.58,
-      "high": 39.66,
-      "low": 39.0,
-      "close": 39.25,
-      "volume": 482913,
-      "vwap": 39.31
-    },
-    {
-      "timestamp": "2026-05-13",
-      "open": 38.96,
-      "high": 39.16,
-      "low": 38.11,
-      "close": 38.77,
-      "volume": 467761,
-      "vwap": 38.53
-    },
-    {
-      "timestamp": "2026-05-14",
-      "open": 39.13,
-      "high": 39.68,
-      "low": 38.82,
-      "close": 39.63,
-      "volume": 458365,
-      "vwap": 39.44
-    },
-    {
-      "timestamp": "2026-05-15",
-      "open": 39.71,
-      "high": 39.85,
-      "low": 39.29,
-      "close": 39.38,
-      "volume": 435761,
-      "vwap": 39.52
-    },
-    {
-      "timestamp": "2026-05-18",
-      "open": 39.44,
-      "high": 40.48,
-      "low": 39.44,
-      "close": 40.17,
-      "volume": 374789,
-      "vwap": 40.2
-    },
-    {
-      "timestamp": "2026-05-19",
-      "open": 40.19,
-      "high": 40.34,
-      "low": 38.82,
-      "close": 38.88,
-      "volume": 365766,
-      "vwap": 39.28
-    },
-    {
-      "timestamp": "2026-05-20",
-      "open": 38.88,
-      "high": 39.58,
-      "low": 38.5,
-      "close": 39.55,
-      "volume": 386138,
-      "vwap": 39.31
-    },
-    {
-      "timestamp": "2026-05-21",
-      "open": 39.16,
-      "high": 40.18,
-      "low": 38.47,
-      "close": 40.12,
-      "volume": 530471,
-      "vwap": 39.9
-    },
-    {
-      "timestamp": "2026-05-22",
-      "open": 40.15,
-      "high": 40.65,
-      "low": 39.7,
-      "close": 40.19,
-      "volume": 390856,
-      "vwap": 40.17
-    },
-    {
-      "timestamp": "2026-05-26",
-      "open": 40.14,
-      "high": 40.36,
-      "low": 39.66,
-      "close": 40.03,
-      "volume": 393542,
-      "vwap": 40.03
-    },
-    {
-      "timestamp": "2026-05-27",
-      "open": 40.02,
-      "high": 40.74,
-      "low": 39.8,
-      "close": 40.02,
-      "volume": 348637,
-      "vwap": 40.04
-    },
-    {
-      "timestamp": "2026-05-28",
-      "open": 39.81,
-      "high": 40.3,
-      "low": 39.58,
-      "close": 39.83,
-      "volume": 380876,
-      "vwap": 39.89
-    },
-    {
-      "timestamp": "2026-05-29",
-      "open": 39.77,
-      "high": 39.83,
-      "low": 39.02,
-      "close": 39.06,
-      "volume": 672941,
-      "vwap": 39.17
-    },
-    {
-      "timestamp": "2026-06-01",
-      "open": 38.72,
-      "high": 39.46,
-      "low": 38.4,
-      "close": 39.1,
-      "volume": 721200,
-      "vwap": 39.07
-    },
-    {
-      "timestamp": "2026-06-02",
-      "open": 38.8,
-      "high": 39.44,
-      "low": 38.7,
-      "close": 39.35,
-      "volume": 533679,
-      "vwap": 39.2
-    },
-    {
-      "timestamp": "2026-06-03",
-      "open": 39.12,
-      "high": 39.27,
-      "low": 38.59,
-      "close": 39.19,
-      "volume": 562592,
-      "vwap": 39.03
-    },
-    {
-      "timestamp": "2026-06-04",
-      "open": 40.22,
-      "high": 40.27,
-      "low": 39.42,
-      "close": 39.88,
-      "volume": 754481,
-      "vwap": 39.77
-    },
-    {
-      "timestamp": "2026-06-05",
-      "open": 41.74,
-      "high": 43.39,
-      "low": 41.58,
-      "close": 42.54,
-      "volume": 1388106,
-      "vwap": 42.47
-    },
-    {
-      "timestamp": "2026-06-08",
-      "open": 42.32,
-      "high": 43.46,
-      "low": 42.2,
-      "close": 42.43,
-      "volume": 1306693,
-      "vwap": 42.69
-    },
-    {
-      "timestamp": "2026-06-09",
-      "open": 42.68,
-      "high": 44.26,
-      "low": 42.68,
-      "close": 44.22,
-      "volume": 862643,
-      "vwap": 43.91
-    },
-    {
-      "timestamp": "2026-06-10",
-      "open": 44.6,
-      "high": 45.2,
-      "low": 44.19,
-      "close": 44.87,
-      "volume": 831503,
-      "vwap": 44.8
-    },
-    {
-      "timestamp": "2026-06-11",
-      "open": 45.03,
-      "high": 46.18,
-      "low": 44.54,
-      "close": 46.16,
-      "volume": 907727,
-      "vwap": 45.55
-    },
-    {
-      "timestamp": "2026-06-12",
-      "open": 46.0,
-      "high": 47.0,
-      "low": 45.64,
-      "close": 45.93,
-      "volume": 1041899,
-      "vwap": 46.33
-    },
-    {
-      "timestamp": "2026-06-15",
-      "open": 45.71,
-      "high": 45.71,
-      "low": 43.84,
-      "close": 44.0,
-      "volume": 656787,
-      "vwap": 44.32
-    },
-    {
-      "timestamp": "2026-06-16",
-      "open": 44.4,
-      "high": 44.54,
-      "low": 43.8,
-      "close": 43.98,
-      "volume": 695650,
-      "vwap": 44.05
-    },
-    {
-      "timestamp": "2026-06-17",
-      "open": 43.82,
-      "high": 44.3,
-      "low": 42.97,
-      "close": 43.48,
-      "volume": 816480,
-      "vwap": 43.43
-    },
-    {
-      "timestamp": "2026-06-18",
-      "open": 43.53,
-      "high": 44.3,
-      "low": 43.01,
-      "close": 44.15,
-      "volume": 1026986,
-      "vwap": 44.05
-    },
-    {
-      "timestamp": "2026-06-22",
-      "open": 44.75,
-      "high": 44.75,
-      "low": 43.06,
-      "close": 43.86,
-      "volume": 877952,
-      "vwap": 43.66
-    },
-    {
-      "timestamp": "2026-06-23",
-      "open": 44.02,
-      "high": 44.71,
-      "low": 43.87,
-      "close": 43.91,
-      "volume": 545192,
-      "vwap": 44.13
-    },
-    {
-      "timestamp": "2026-06-24",
-      "open": 43.93,
-      "high": 44.96,
-      "low": 43.9,
-      "close": 44.57,
-      "volume": 519974,
-      "vwap": 44.6
-    },
-    {
-      "timestamp": "2026-06-25",
-      "open": 44.59,
-      "high": 45.7,
-      "low": 44.26,
-      "close": 44.83,
-      "volume": 392283,
-      "vwap": 44.9
-    },
-    {
-      "timestamp": "2026-06-26",
-      "open": 45.03,
-      "high": 45.84,
-      "low": 44.75,
-      "close": 45.47,
-      "volume": 2385935,
-      "vwap": 45.42
-    },
-    {
-      "timestamp": "2026-06-29",
-      "open": 45.29,
-      "high": 45.49,
-      "low": 44.61,
-      "close": 44.77,
-      "volume": 597844,
-      "vwap": 44.8
-    },
-    {
-      "timestamp": "2026-06-30",
-      "open": 44.87,
-      "high": 45.27,
-      "low": 44.09,
-      "close": 44.24,
-      "volume": 541542,
-      "vwap": 44.39
-    },
-    {
-      "timestamp": "2026-07-01",
-      "open": 44.51,
-      "high": 45.23,
-      "low": 44.4,
-      "close": 44.54,
-      "volume": 521281,
-      "vwap": 44.7
-    },
-    {
-      "timestamp": "2026-07-02",
-      "open": 44.55,
-      "high": 44.65,
-      "low": 43.61,
-      "close": 44.27,
-      "volume": 380174,
-      "vwap": 44.13
-    },
-    {
-      "timestamp": "2026-07-06",
-      "open": 44.1,
-      "high": 44.98,
-      "low": 43.81,
-      "close": 44.4,
-      "volume": 379783,
-      "vwap": 44.47
-    },
-    {
-      "timestamp": "2026-07-07",
-      "open": 44.87,
-      "high": 45.34,
-      "low": 44.68,
-      "close": 45.17,
-      "volume": 416794,
-      "vwap": 45.14
-    },
-    {
-      "timestamp": "2026-07-08",
-      "open": 44.42,
-      "high": 45.23,
-      "low": 44.24,
-      "close": 44.42,
-      "volume": 429805,
-      "vwap": 44.66
-    },
-    {
-      "timestamp": "2026-07-09",
-      "open": 44.38,
-      "high": 44.85,
-      "low": 44.09,
-      "close": 44.43,
-      "volume": 315349,
-      "vwap": 44.5
-    },
-    {
-      "timestamp": "2026-07-10",
-      "open": 44.57,
-      "high": 44.93,
-      "low": 44.49,
-      "close": 44.6,
-      "volume": 199281,
-      "vwap": 44.63
-    },
-    {
-      "timestamp": "2026-07-13",
-      "open": 45.0,
-      "high": 45.56,
-      "low": 44.97,
-      "close": 45.36,
-      "volume": 342282,
-      "vwap": 45.28
-    },
-    {
-      "timestamp": "2026-07-14",
-      "open": 44.96,
-      "high": 45.59,
-      "low": 44.96,
-      "close": 45.3,
-      "volume": 399600,
-      "vwap": 45.34
-    },
-    {
-      "timestamp": "2026-07-15",
-      "open": 45.38,
-      "high": 46.77,
-      "low": 44.96,
-      "close": 46.47,
-      "volume": 580991,
-      "vwap": 46.38
-    },
-    {
-      "timestamp": "2026-07-16",
-      "open": 46.94,
-      "high": 48.4,
-      "low": 46.9,
-      "close": 48.17,
-      "volume": 575154,
-      "vwap": 47.99
-    },
-    {
-      "timestamp": "2026-07-17",
-      "open": 48.14,
-      "high": 48.88,
-      "low": 47.28,
-      "close": 47.58,
-      "volume": 548541,
-      "vwap": 47.79
-    },
-    {
-      "timestamp": "2026-07-20",
-      "open": 47.6,
-      "high": 47.62,
-      "low": 47.02,
-      "close": 47.23,
-      "volume": 282937,
-      "vwap": 47.25
-    },
-    {
-      "timestamp": "2026-07-21",
-      "open": 47.54,
-      "high": 47.54,
-      "low": 46.78,
-      "close": 46.95,
-      "volume": 309814,
-      "vwap": 47.0
-    },
-    {
-      "timestamp": "2026-07-22",
-      "open": 47.87,
-      "high": 47.87,
-      "low": 46.56,
-      "close": 47.01,
-      "volume": 394027,
-      "vwap": 46.95
-    },
-    {
-      "timestamp": "2026-07-23",
-      "open": 46.66,
-      "high": 47.54,
-      "low": 46.35,
-      "close": 47.34,
-      "volume": 464501,
-      "vwap": 47.31
-    },
-    {
-      "timestamp": "2026-07-24",
-      "open": 47.35,
-      "high": 47.9,
-      "low": 46.76,
-      "close": 47.72,
-      "volume": 387583,
-      "vwap": 47.38
-    },
-    {
-      "timestamp": "2026-07-27",
-      "open": 47.51,
-      "high": 48.74,
-      "low": 47.51,
-      "close": 48.46,
-      "volume": 380247,
-      "vwap": 48.44
-    },
-    {
-      "timestamp": "2026-07-28",
-      "open": 48.52,
-      "high": 49.67,
-      "low": 48.52,
-      "close": 49.22,
-      "volume": 601412,
-      "vwap": 49.17
-    },
-    {
-      "timestamp": "2026-07-29",
-      "open": 49.25,
-      "high": 49.8,
-      "low": 49.02,
-      "close": 49.36,
-      "volume": 447847,
-      "vwap": 49.37
-    },
-    {
-      "timestamp": "2026-07-30",
-      "open": 49.22,
-      "high": 49.22,
-      "low": 47.37,
-      "close": 47.6,
-      "volume": 451872,
-      "vwap": 47.68
-    },
-    {
-      "timestamp": "2026-07-31",
-      "open": 48.19,
-      "high": 48.19,
-      "low": 46.94,
-      "close": 47.91,
-      "volume": 550230,
-      "vwap": 47.82
-    },
-    {
-      "timestamp": "2026-08-03",
-      "open": 48.54,
-      "high": 49.23,
-      "low": 48.41,
-      "close": 48.74,
-      "volume": 391308,
-      "vwap": 48.82
-    },
-    {
-      "timestamp": "2026-08-04",
-      "open": 48.36,
-      "high": 49.34,
-      "low": 47.66,
-      "close": 49.18,
-      "volume": 402910,
-      "vwap": 49.13
-    },
-    {
-      "timestamp": "2026-08-05",
-      "open": 49.18,
-      "high": 49.18,
-      "low": 48.48,
-      "close": 48.93,
-      "volume": 495532,
-      "vwap": 48.83
-    },
-    {
-      "timestamp": "2026-08-06",
-      "open": 49.19,
-      "high": 49.44,
-      "low": 48.39,
-      "close": 48.55,
-      "volume": 459453,
-      "vwap": 48.62
-    },
-    {
-      "timestamp": "2026-08-07",
-      "open": 49.05,
-      "high": 49.33,
-      "low": 48.01,
-      "close": 48.54,
-      "volume": 323444,
-      "vwap": 48.77
-    },
-    {
-      "timestamp": "2026-08-10",
-      "open": 48.3,
-      "high": 48.51,
-      "low": 47.77,
-      "close": 47.92,
-      "volume": 285907,
-      "vwap": 48.03
-    },
-    {
-      "timestamp": "2026-08-11",
-      "open": 48.04,
-      "high": 48.62,
-      "low": 47.92,
-      "close": 48.28,
-      "volume": 240921,
-      "vwap": 48.37
-    },
-    {
-      "timestamp": "2026-08-12",
-      "open": 47.94,
-      "high": 48.55,
-      "low": 47.75,
-      "close": 48.43,
-      "volume": 306697,
-      "vwap": 48.35
-    },
-    {
-      "timestamp": "2026-08-13",
-      "open": 48.78,
-      "high": 49.11,
-      "low": 47.87,
-      "close": 48.12,
-      "volume": 242066,
-      "vwap": 48.17
-    },
-    {
-      "timestamp": "2026-08-14",
-      "open": 48.14,
-      "high": 48.32,
-      "low": 47.82,
-      "close": 48.13,
-      "volume": 245462,
-      "vwap": 48.17
-    },
-    {
-      "timestamp": "2026-08-17",
-      "open": 47.16,
-      "high": 48.05,
-      "low": 47.16,
-      "close": 47.72,
-      "volume": 278151,
-      "vwap": 47.73
-    },
-    {
-      "timestamp": "2026-08-18",
-      "open": 48.17,
-      "high": 48.26,
-      "low": 47.07,
-      "close": 47.1,
-      "volume": 350449,
-      "vwap": 47.46
-    },
-    {
-      "timestamp": "2026-08-19",
-      "open": 47.36,
-      "high": 47.81,
-      "low": 47.18,
-      "close": 47.22,
-      "volume": 245654,
-      "vwap": 47.42
-    },
-    {
-      "timestamp": "2026-08-20",
-      "open": 46.93,
-      "high": 47.52,
-      "low": 46.38,
-      "close": 47.1,
-      "volume": 624599,
-      "vwap": 47.04
-    },
-    {
-      "timestamp": "2026-08-21",
-      "open": 47.44,
-      "high": 47.44,
-      "low": 46.77,
-      "close": 46.81,
-      "volume": 355441,
-      "vwap": 46.96
-    },
-    {
-      "timestamp": "2026-08-24",
-      "open": 47.18,
-      "high": 47.55,
-      "low": 46.77,
-      "close": 46.86,
-      "volume": 413064,
-      "vwap": 46.94
-    },
-    {
-      "timestamp": "2026-08-25",
-      "open": 46.91,
-      "high": 46.91,
-      "low": 46.23,
-      "close": 46.59,
-      "volume": 295199,
-      "vwap": 46.51
-    },
-    {
-      "timestamp": "2026-08-26",
-      "open": 46.81,
-      "high": 48.06,
-      "low": 46.77,
-      "close": 47.77,
-      "volume": 451025,
-      "vwap": 47.58
-    },
-    {
-      "timestamp": "2026-08-27",
-      "open": 47.4,
-      "high": 47.65,
-      "low": 47.05,
-      "close": 47.15,
-      "volume": 336944,
-      "vwap": 47.28
-    },
-    {
-      "timestamp": "2026-08-28",
-      "open": 47.49,
-      "high": 47.98,
-      "low": 47.16,
-      "close": 47.2,
-      "volume": 316197,
-      "vwap": 47.35
-    },
-    {
-      "timestamp": "2026-08-31",
-      "open": 47.08,
-      "high": 47.09,
-      "low": 46.25,
-      "close": 46.63,
-      "volume": 412076,
-      "vwap": 46.58
-    },
-    {
-      "timestamp": "2026-09-01",
-      "open": 46.63,
-      "high": 46.88,
-      "low": 46.22,
-      "close": 46.41,
-      "volume": 357054,
-      "vwap": 46.44
-    },
-    {
-      "timestamp": "2026-09-02",
-      "open": 46.49,
-      "high": 46.95,
-      "low": 46.14,
-      "close": 46.46,
-      "volume": 376866,
-      "vwap": 46.61
-    },
-    {
-      "timestamp": "2026-09-03",
-      "open": 46.8,
-      "high": 47.27,
-      "low": 46.5,
-      "close": 47.23,
-      "volume": 362858,
-      "vwap": 47.1
-    },
-    {
-      "timestamp": "2026-09-04",
-      "open": 46.79,
-      "high": 47.23,
-      "low": 46.76,
-      "close": 47.05,
-      "volume": 367847,
-      "vwap": 47.0
-    },
-    {
-      "timestamp": "2026-09-08",
-      "open": 45.81,
-      "high": 50.95,
-      "low": 45.77,
-      "close": 50.6,
-      "volume": 1019473,
-      "vwap": 49.5
-    },
-    {
-      "timestamp": "2026-09-09",
-      "open": 50.6,
-      "high": 50.9,
-      "low": 48.7,
-      "close": 49.74,
-      "volume": 1093972,
-      "vwap": 49.57
-    },
-    {
-      "timestamp": "2026-09-10",
-      "open": 49.74,
-      "high": 51.29,
-      "low": 48.14,
-      "close": 49.07,
-      "volume": 725119,
-      "vwap": 48.94
-    },
-    {
-      "timestamp": "2026-09-11",
-      "open": 49.48,
-      "high": 49.57,
-      "low": 48.73,
-      "close": 49.43,
-      "volume": 495073,
-      "vwap": 49.32
-    },
-    {
-      "timestamp": "2026-09-14",
-      "open": 49.63,
-      "high": 49.94,
-      "low": 48.55,
-      "close": 49.59,
-      "volume": 650224,
-      "vwap": 49.35
-    },
-    {
-      "timestamp": "2026-09-15",
-      "open": 48.63,
-      "high": 50.31,
-      "low": 48.63,
-      "close": 49.91,
-      "volume": 619383,
-      "vwap": 49.86
-    },
-    {
-      "timestamp": "2026-09-16",
-      "open": 50.11,
-      "high": 51.05,
-      "low": 50.02,
-      "close": 50.34,
-      "volume": 467960,
-      "vwap": 50.5
-    },
-    {
-      "timestamp": "2026-09-17",
-      "open": 50.53,
-      "high": 50.53,
-      "low": 49.24,
-      "close": 49.3,
-      "volume": 426826,
-      "vwap": 49.46
-    },
-    {
-      "timestamp": "2026-09-18",
-      "open": 49.2,
-      "high": 49.78,
-      "low": 48.63,
-      "close": 49.77,
-      "volume": 1392122,
-      "vwap": 49.66
-    },
-    {
-      "timestamp": "2026-09-21",
-      "open": 49.86,
-      "high": 49.98,
-      "low": 49.24,
-      "close": 49.43,
-      "volume": 464800,
-      "vwap": 49.49
-    },
-    {
-      "timestamp": "2026-09-22",
-      "open": 50.01,
-      "high": 50.42,
-      "low": 49.64,
-      "close": 49.94,
-      "volume": 416660,
-      "vwap": 49.94
-    },
-    {
-      "timestamp": "2026-09-23",
-      "open": 49.64,
-      "high": 50.51,
-      "low": 49.39,
-      "close": 49.69,
-      "volume": 372621,
-      "vwap": 49.85
-    },
-    {
-      "timestamp": "2026-09-24",
-      "open": 49.85,
-      "high": 50.16,
-      "low": 49.27,
-      "close": 49.54,
-      "volume": 370223,
-      "vwap": 49.49
-    },
-    {
-      "timestamp": "2026-09-25",
-      "open": 49.06,
-      "high": 49.86,
-      "low": 48.9,
-      "close": 49.78,
-      "volume": 424253,
-      "vwap": 49.62
-    },
-    {
-      "timestamp": "2026-09-28",
-      "open": 49.4,
-      "high": 49.66,
-      "low": 48.45,
-      "close": 49.02,
-      "volume": 535813,
-      "vwap": 49.02
-    },
-    {
-      "timestamp": "2026-09-29",
-      "open": 48.77,
-      "high": 49.27,
-      "low": 48.55,
-      "close": 48.62,
-      "volume": 429807,
-      "vwap": 48.76
-    },
-    {
-      "timestamp": "2026-09-30",
-      "open": 48.66,
-      "high": 48.7,
-      "low": 47.94,
-      "close": 48.1,
-      "volume": 477041,
-      "vwap": 48.15
-    },
-    {
-      "timestamp": "2026-10-01",
-      "open": 47.95,
-      "high": 48.74,
-      "low": 47.62,
-      "close": 48.46,
-      "volume": 346566,
-      "vwap": 48.4
-    },
-    {
-      "timestamp": "2026-10-02",
-      "open": 48.83,
-      "high": 49.4,
-      "low": 48.72,
-      "close": 48.97,
-      "volume": 370083,
-      "vwap": 49.03
-    },
-    {
-      "timestamp": "2026-10-05",
-      "open": 48.83,
-      "high": 49.18,
-      "low": 48.33,
-      "close": 48.49,
-      "volume": 428591,
-      "vwap": 48.65
-    },
-    {
-      "timestamp": "2026-10-06",
-      "open": 48.62,
-      "high": 49.15,
-      "low": 48.31,
-      "close": 48.4,
-      "volume": 429903,
-      "vwap": 48.57
-    },
-    {
-      "timestamp": "2026-10-07",
-      "open": 48.14,
-      "high": 48.8,
-      "low": 47.95,
-      "close": 48.75,
-      "volume": 380641,
-      "vwap": 48.6
-    },
-    {
-      "timestamp": "2026-10-08",
-      "open": 48.13,
-      "high": 49.92,
-      "low": 48.1,
-      "close": 49.89,
-      "volume": 496767,
-      "vwap": 49.43
-    },
-    {
-      "timestamp": "2026-10-09",
-      "open": 49.82,
-      "high": 50.25,
-      "low": 49.61,
-      "close": 49.63,
-      "volume": 277889,
-      "vwap": 49.86
-    },
-    {
-      "timestamp": "2026-10-12",
-      "open": 49.63,
-      "high": 50.54,
-      "low": 49.63,
-      "close": 50.17,
-      "volume": 274538,
-      "vwap": 50.25
-    },
-    {
-      "timestamp": "2026-10-13",
-      "open": 50.58,
-      "high": 50.98,
-      "low": 50.2,
-      "close": 50.69,
-      "volume": 265149,
-      "vwap": 50.54
-    },
-    {
-      "timestamp": "2026-10-14",
-      "open": 50.47,
-      "high": 50.85,
-      "low": 50.16,
-      "close": 50.64,
-      "volume": 383895,
-      "vwap": 50.47
-    },
-    {
-      "timestamp": "2026-10-15",
-      "open": 51.38,
-      "high": 52.1,
-      "low": 50.62,
-      "close": 50.76,
-      "volume": 496619,
-      "vwap": 51.02
-    },
-    {
-      "timestamp": "2026-10-16",
-      "open": 51.19,
-      "high": 51.52,
-      "low": 50.55,
-      "close": 51.15,
-      "volume": 462897,
-      "vwap": 51.04
-    },
-    {
-      "timestamp": "2026-10-19",
-      "open": 50.54,
-      "high": 51.8,
-      "low": 50.54,
-      "close": 51.41,
-      "volume": 387523,
-      "vwap": 51.46
-    },
-    {
-      "timestamp": "2026-10-20",
-      "open": 51.8,
-      "high": 52.12,
-      "low": 51.41,
-      "close": 51.56,
-      "volume": 253563,
-      "vwap": 51.63
-    },
-    {
-      "timestamp": "2026-10-21",
-      "open": 51.62,
-      "high": 52.31,
-      "low": 51.05,
-      "close": 52.28,
-      "volume": 397044,
-      "vwap": 52.07
-    },
-    {
-      "timestamp": "2026-10-22",
-      "open": 52.57,
-      "high": 54.13,
-      "low": 52.57,
-      "close": 53.88,
-      "volume": 385589,
-      "vwap": 53.72
-    },
-    {
-      "timestamp": "2026-10-23",
-      "open": 53.56,
-      "high": 53.88,
-      "low": 53.22,
-      "close": 53.67,
-      "volume": 287553,
-      "vwap": 53.64
-    },
-    {
-      "timestamp": "2026-10-26",
-      "open": 53.95,
-      "high": 54.55,
-      "low": 53.86,
-      "close": 54.04,
-      "volume": 381614,
-      "vwap": 54.09
-    },
-    {
-      "timestamp": "2026-10-27",
-      "open": 54.28,
-      "high": 54.28,
-      "low": 53.38,
-      "close": 53.54,
-      "volume": 299482,
-      "vwap": 53.58
-    },
-    {
-      "timestamp": "2026-10-28",
-      "open": 53.18,
-      "high": 53.63,
-      "low": 53.01,
-      "close": 53.3,
-      "volume": 362333,
-      "vwap": 53.3
-    },
-    {
-      "timestamp": "2026-10-29",
-      "open": 52.96,
-      "high": 53.93,
-      "low": 52.96,
-      "close": 53.93,
-      "volume": 271186,
-      "vwap": 53.72
-    },
-    {
-      "timestamp": "2026-10-30",
-      "open": 54.6,
-      "high": 54.87,
-      "low": 53.24,
-      "close": 53.48,
-      "volume": 519277,
-      "vwap": 53.59
-    },
-    {
-      "timestamp": "2026-11-02",
-      "open": 53.84,
-      "high": 54.57,
-      "low": 53.31,
-      "close": 54.0,
-      "volume": 588985,
-      "vwap": 54.09
-    },
-    {
-      "timestamp": "2026-11-03",
-      "open": 54.26,
-      "high": 54.47,
-      "low": 53.42,
-      "close": 53.62,
-      "volume": 479179,
-      "vwap": 53.89
-    },
-    {
-      "timestamp": "2026-11-04",
-      "open": 54.72,
-      "high": 55.34,
-      "low": 53.88,
-      "close": 54.73,
-      "volume": 351835,
-      "vwap": 54.72
-    },
-    {
-      "timestamp": "2026-11-05",
-      "open": 55.31,
-      "high": 55.7,
-      "low": 53.33,
-      "close": 53.67,
-      "volume": 464462,
-      "vwap": 54.03
-    },
-    {
-      "timestamp": "2026-11-06",
-      "open": 52.83,
-      "high": 53.24,
-      "low": 52.1,
-      "close": 52.9,
-      "volume": 317162,
-      "vwap": 52.92
-    },
-    {
-      "timestamp": "2026-11-09",
-      "open": 53.39,
-      "high": 54.17,
-      "low": 53.14,
-      "close": 53.77,
-      "volume": 394867,
-      "vwap": 53.82
-    },
-    {
-      "timestamp": "2026-11-10",
-      "open": 53.4,
-      "high": 54.88,
-      "low": 53.26,
-      "close": 54.79,
-      "volume": 309330,
-      "vwap": 54.57
-    },
-    {
-      "timestamp": "2026-11-11",
-      "open": 54.36,
-      "high": 54.82,
-      "low": 53.91,
-      "close": 54.28,
-      "volume": 297169,
-      "vwap": 54.24
-    },
-    {
-      "timestamp": "2026-11-12",
-      "open": 54.75,
-      "high": 54.77,
-      "low": 54.05,
-      "close": 54.77,
-      "volume": 469409,
-      "vwap": 54.54
-    },
-    {
-      "timestamp": "2026-11-13",
-      "open": 54.62,
-      "high": 55.16,
-      "low": 54.44,
-      "close": 54.64,
-      "volume": 308626,
-      "vwap": 54.76
-    },
-    {
-      "timestamp": "2026-11-16",
-      "open": 55.2,
-      "high": 55.43,
-      "low": 54.48,
-      "close": 54.64,
-      "volume": 320206,
-      "vwap": 54.66
-    },
-    {
-      "timestamp": "2026-11-17",
-      "open": 54.09,
-      "high": 54.83,
-      "low": 53.94,
-      "close": 54.09,
-      "volume": 340039,
-      "vwap": 54.23
-    },
-    {
-      "timestamp": "2026-11-18",
-      "open": 53.71,
-      "high": 54.82,
-      "low": 53.71,
-      "close": 54.7,
-      "volume": 363208,
-      "vwap": 54.61
-    },
-    {
-      "timestamp": "2026-11-19",
-      "open": 54.82,
-      "high": 55.35,
-      "low": 53.63,
-      "close": 53.82,
-      "volume": 334982,
-      "vwap": 53.95
-    },
-    {
-      "timestamp": "2026-11-20",
-      "open": 53.95,
-      "high": 54.59,
-      "low": 53.41,
-      "close": 53.61,
-      "volume": 309151,
-      "vwap": 53.76
-    },
-    {
-      "timestamp": "2026-11-23",
-      "open": 53.79,
-      "high": 54.9,
-      "low": 53.36,
-      "close": 54.79,
-      "volume": 263408,
-      "vwap": 54.61
-    },
-    {
-      "timestamp": "2026-11-24",
-      "open": 54.63,
-      "high": 55.34,
-      "low": 54.47,
-      "close": 54.77,
-      "volume": 327637,
-      "vwap": 54.92
-    },
-    {
-      "timestamp": "2026-11-25",
-      "open": 54.59,
-      "high": 55.3,
-      "low": 54.32,
-      "close": 55.14,
-      "volume": 391177,
-      "vwap": 54.95
-    },
-    {
-      "timestamp": "2026-11-27",
-      "open": 55.14,
-      "high": 55.63,
-      "low": 54.75,
-      "close": 55.3,
-      "volume": 127501,
-      "vwap": 55.24
-    },
-    {
-      "timestamp": "2026-11-30",
-      "open": 55.37,
-      "high": 55.38,
-      "low": 54.34,
-      "close": 54.39,
-      "volume": 390190,
-      "vwap": 54.49
-    },
-    {
-      "timestamp": "2026-12-01",
-      "open": 54.52,
-      "high": 55.1,
-      "low": 54.0,
-      "close": 54.38,
-      "volume": 448240,
-      "vwap": 54.59
-    },
-    {
-      "timestamp": "2026-12-02",
-      "open": 54.61,
-      "high": 55.18,
-      "low": 54.07,
-      "close": 54.27,
-      "volume": 406734,
-      "vwap": 54.48
-    },
-    {
-      "timestamp": "2026-12-03",
-      "open": 53.77,
-      "high": 54.76,
-      "low": 53.73,
-      "close": 54.76,
-      "volume": 579729,
-      "vwap": 54.14
+      "open": 183.67,
+      "high": 184.19,
+      "low": 181.67,
+      "close": 181.73,
+      "volume": 1597563,
+      "vwap": 182.19
     }
   ],
   "ADPT": [
@@ -6639,12 +4423,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 31.08,
+      "open": 31.47,
       "high": 31.94,
-      "low": 30.93,
-      "close": 31.14,
-      "volume": 1531958,
-      "vwap": 31.36
+      "low": 30.77,
+      "close": 31.16,
+      "volume": 1532323,
+      "vwap": 31.35
     }
   ],
   "AEE": [
@@ -8855,11 +6639,11 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 114.52,
-      "high": 114.66,
-      "low": 113.16,
-      "close": 114.22,
-      "volume": 2982376,
+      "open": 114.4,
+      "high": 115.05,
+      "low": 113.12,
+      "close": 114.24,
+      "volume": 2982380,
       "vwap": 114.14
     }
   ],
@@ -11071,12 +8855,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 19.27,
-      "high": 20.85,
+      "open": 19.49,
+      "high": 20.86,
       "low": 19.27,
-      "close": 20.48,
-      "volume": 13135783,
-      "vwap": 20.44
+      "close": 20.45,
+      "volume": 13137906,
+      "vwap": 20.41
     }
   ],
   "AES": [
@@ -15485,12 +13269,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 3.54,
-      "high": 3.54,
-      "low": 2.99,
-      "close": 3.11,
-      "volume": 1291853,
-      "vwap": 3.18
+      "open": 3.56,
+      "high": 3.65,
+      "low": 2.97,
+      "close": 3.08,
+      "volume": 1574392,
+      "vwap": 3.17
     }
   ],
   "ALH": [
@@ -17701,12 +15485,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 26.23,
+      "open": 26.18,
       "high": 26.57,
       "low": 26.17,
-      "close": 26.36,
-      "volume": 1352353,
-      "vwap": 26.39
+      "close": 26.35,
+      "volume": 1352522,
+      "vwap": 26.38
     }
   ],
   "ALKS": [
@@ -19917,12 +17701,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 52.21,
-      "high": 53.26,
-      "low": 51.9,
-      "close": 52.63,
-      "volume": 1353666,
-      "vwap": 52.75
+      "open": 52.17,
+      "high": 53.33,
+      "low": 51.44,
+      "close": 52.65,
+      "volume": 1404568,
+      "vwap": 52.7
     }
   ],
   "AMPL": [
@@ -22133,11 +19917,11 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 19.14,
-      "high": 19.95,
-      "low": 18.9,
+      "open": 19.41,
+      "high": 19.97,
+      "low": 18.88,
       "close": 19.41,
-      "volume": 2513248,
+      "volume": 2514375,
       "vwap": 19.45
     }
   ],
@@ -24349,11 +22133,11 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 24.44,
-      "high": 25.16,
-      "low": 24.41,
-      "close": 24.95,
-      "volume": 4764492,
+      "open": 24.25,
+      "high": 25.2,
+      "low": 24.25,
+      "close": 24.97,
+      "volume": 4765012,
       "vwap": 24.92
     }
   ],
@@ -26565,12 +24349,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 185.79,
-      "high": 185.81,
-      "low": 176.54,
-      "close": 178.24,
-      "volume": 1439208,
-      "vwap": 180.03
+      "open": 184.0,
+      "high": 186.51,
+      "low": 176.38,
+      "close": 178.06,
+      "volume": 1451542,
+      "vwap": 179.75
     }
   ],
   "ARQQ": [
@@ -28782,11 +26566,11 @@
     {
       "timestamp": "2026-12-03",
       "open": 24.79,
-      "high": 30.0,
-      "low": 21.84,
-      "close": 26.07,
-      "volume": 8784078,
-      "vwap": 27.51
+      "high": 30.01,
+      "low": 21.65,
+      "close": 26.05,
+      "volume": 8855396,
+      "vwap": 26.84
     }
   ],
   "ARX": [
@@ -30997,11 +28781,11 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 19.95,
-      "high": 20.02,
-      "low": 19.95,
+      "open": 19.93,
+      "high": 20.03,
+      "low": 19.93,
       "close": 20.0,
-      "volume": 1739012,
+      "volume": 1740648,
       "vwap": 19.97
     }
   ],
@@ -32448,12 +30232,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 56.25,
-      "high": 58.07,
-      "low": 55.97,
-      "close": 57.95,
-      "volume": 708053,
-      "vwap": 57.11
+      "open": 56.08,
+      "high": 58.1,
+      "low": 55.78,
+      "close": 57.99,
+      "volume": 708263,
+      "vwap": 57.35
     }
   ],
   "ASND": [
@@ -34664,12 +32448,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 281.34,
-      "high": 282.55,
-      "low": 279.77,
-      "close": 280.41,
-      "volume": 445294,
-      "vwap": 280.96
+      "open": 282.0,
+      "high": 282.57,
+      "low": 279.28,
+      "close": 280.47,
+      "volume": 445343,
+      "vwap": 280.88
     }
   ],
   "ATEN": [
@@ -36880,12 +34664,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 33.62,
-      "high": 35.79,
+      "open": 34.0,
+      "high": 36.06,
       "low": 33.2,
-      "close": 34.38,
-      "volume": 3190515,
-      "vwap": 34.84
+      "close": 34.35,
+      "volume": 3191041,
+      "vwap": 34.67
     }
   ],
   "ATEX": [
@@ -39096,12 +36880,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 108.99,
-      "high": 113.13,
-      "low": 108.87,
-      "close": 109.18,
-      "volume": 382366,
-      "vwap": 110.21
+      "open": 110.5,
+      "high": 113.39,
+      "low": 108.66,
+      "close": 109.57,
+      "volume": 382968,
+      "vwap": 110.2
     }
   ],
   "ATKR": [
@@ -43231,12 +41015,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 180.5,
-      "high": 183.31,
-      "low": 180.5,
-      "close": 182.82,
-      "volume": 380705,
-      "vwap": 182.67
+      "open": 179.29,
+      "high": 183.35,
+      "low": 179.29,
+      "close": 182.66,
+      "volume": 380731,
+      "vwap": 182.58
     }
   ],
   "AWK": [
@@ -45447,12 +43231,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 153.46,
+      "open": 152.81,
       "high": 155.39,
-      "low": 152.64,
-      "close": 155.24,
-      "volume": 1469737,
-      "vwap": 154.12
+      "low": 152.62,
+      "close": 155.28,
+      "volume": 1469785,
+      "vwap": 154.42
     }
   ],
   "AXTA": [
@@ -47663,12 +45447,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 38.47,
-      "high": 38.75,
-      "low": 38.25,
-      "close": 38.42,
-      "volume": 2368176,
-      "vwap": 38.48
+      "open": 38.51,
+      "high": 38.78,
+      "low": 38.21,
+      "close": 38.43,
+      "volume": 2368256,
+      "vwap": 38.49
     }
   ],
   "BANF": [
@@ -49879,12 +47663,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 115.27,
-      "high": 117.63,
-      "low": 114.7,
-      "close": 117.28,
-      "volume": 338577,
-      "vwap": 116.36
+      "open": 115.0,
+      "high": 117.68,
+      "low": 113.26,
+      "close": 117.44,
+      "volume": 338580,
+      "vwap": 116.47
     }
   ],
   "BB": [
@@ -52095,11 +49879,11 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 11.08,
+      "open": 11.11,
       "high": 11.47,
-      "low": 10.69,
-      "close": 10.84,
-      "volume": 22758854,
+      "low": 10.68,
+      "close": 10.83,
+      "volume": 22846990,
       "vwap": 10.89
     }
   ],
@@ -54311,12 +52095,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 88.28,
-      "high": 91.01,
-      "low": 87.49,
+      "open": 88.14,
+      "high": 91.02,
+      "low": 87.44,
       "close": 90.56,
-      "volume": 2524022,
-      "vwap": 89.6
+      "volume": 2524412,
+      "vwap": 89.66
     }
   ],
   "BE": [
@@ -56528,11 +54312,11 @@
     {
       "timestamp": "2026-12-03",
       "open": 231.74,
-      "high": 233.97,
-      "low": 224.28,
-      "close": 227.25,
-      "volume": 12930877,
-      "vwap": 229.61
+      "high": 234.15,
+      "low": 224.21,
+      "close": 227.18,
+      "volume": 13031675,
+      "vwap": 229.57
     }
   ],
   "BEP": [
@@ -58743,11 +56527,11 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 34.37,
+      "open": 34.12,
       "high": 35.0,
-      "low": 34.29,
-      "close": 34.83,
-      "volume": 1093976,
+      "low": 34.12,
+      "close": 34.85,
+      "volume": 1093977,
       "vwap": 34.75
     }
   ],
@@ -60959,12 +58743,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 34.84,
+      "open": 34.91,
       "high": 35.16,
-      "low": 34.41,
+      "low": 34.4,
       "close": 34.95,
-      "volume": 1847405,
-      "vwap": 34.9
+      "volume": 1848215,
+      "vwap": 34.91
     }
   ],
   "BIP": [
@@ -63177,10 +60961,10 @@
       "timestamp": "2026-12-03",
       "open": 45.87,
       "high": 46.63,
-      "low": 45.41,
+      "low": 45.34,
       "close": 46.06,
-      "volume": 2517122,
-      "vwap": 46.14
+      "volume": 2914810,
+      "vwap": 46.1
     }
   ],
   "BIPC": [
@@ -67535,12 +65319,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 10.87,
-      "high": 11.16,
-      "low": 10.69,
+      "open": 11.0,
+      "high": 11.18,
+      "low": 10.67,
       "close": 11.13,
-      "volume": 2299540,
-      "vwap": 11.05
+      "volume": 2299573,
+      "vwap": 11.07
     }
   ],
   "BMRN": [
@@ -69751,12 +67535,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 66.13,
+      "open": 66.17,
       "high": 66.73,
-      "low": 65.45,
-      "close": 66.69,
-      "volume": 1612677,
-      "vwap": 66.4
+      "low": 65.25,
+      "close": 66.73,
+      "volume": 1612688,
+      "vwap": 66.44
     }
   ],
   "BOW": [
@@ -74147,12 +71931,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 12.03,
+      "open": 12.26,
       "high": 12.37,
-      "low": 11.91,
-      "close": 12.04,
-      "volume": 490984,
-      "vwap": 12.16
+      "low": 11.9,
+      "close": 12.07,
+      "volume": 491012,
+      "vwap": 12.12
     }
   ],
   "BSP": [
@@ -75130,12 +72914,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 40.76,
+      "open": 41.93,
       "high": 43.17,
-      "low": 40.58,
-      "close": 42.43,
-      "volume": 3544671,
-      "vwap": 42.09
+      "low": 40.49,
+      "close": 42.44,
+      "volume": 3545016,
+      "vwap": 42.26
     }
   ],
   "BZH": [
@@ -79274,12 +77058,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 687.95,
-      "high": 707.52,
-      "low": 683.0,
-      "close": 704.92,
-      "volume": 424175,
-      "vwap": 699.96
+      "open": 687.25,
+      "high": 707.81,
+      "low": 678.0,
+      "close": 705.31,
+      "volume": 424251,
+      "vwap": 700.86
     }
   ],
   "CBIO": [
@@ -81490,12 +79274,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 23.52,
-      "high": 25.41,
+      "open": 23.29,
+      "high": 25.48,
       "low": 22.74,
-      "close": 23.29,
-      "volume": 2532198,
-      "vwap": 23.84
+      "close": 23.27,
+      "volume": 2532263,
+      "vwap": 23.94
     }
   ],
   "CBLL": [
@@ -83706,12 +81490,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 28.86,
-      "high": 29.57,
-      "low": 28.86,
+      "open": 29.73,
+      "high": 29.99,
+      "low": 28.75,
       "close": 29.47,
-      "volume": 314013,
-      "vwap": 29.28
+      "volume": 314085,
+      "vwap": 29.29
     }
   ],
   "CBRL": [
@@ -85922,12 +83706,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 75.63,
-      "high": 75.84,
-      "low": 72.21,
-      "close": 72.21,
-      "volume": 1212571,
-      "vwap": 73.77
+      "open": 75.59,
+      "high": 76.1,
+      "low": 71.98,
+      "close": 72.26,
+      "volume": 1214967,
+      "vwap": 73.58
     }
   ],
   "CBZ": [
@@ -90147,11 +87931,11 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 7.71,
+      "open": 7.72,
       "high": 7.72,
-      "low": 7.71,
-      "close": 7.71,
-      "volume": 16769937,
+      "low": 7.7,
+      "close": 7.7,
+      "volume": 16770082,
       "vwap": 7.71
     }
   ],
@@ -92363,12 +90147,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 542.27,
-      "high": 542.27,
+      "open": 540.18,
+      "high": 543.94,
       "low": 532.26,
-      "close": 540.78,
-      "volume": 119032,
-      "vwap": 538.46
+      "close": 540.4,
+      "volume": 119041,
+      "vwap": 539.23
     }
   ],
   "CHKP": [
@@ -94579,12 +92363,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 165.88,
+      "open": 163.75,
       "high": 177.29,
-      "low": 165.88,
-      "close": 176.25,
-      "volume": 2266998,
-      "vwap": 173.13
+      "low": 163.75,
+      "close": 176.28,
+      "volume": 2267489,
+      "vwap": 174.06
     }
   ],
   "CHYM": [
@@ -96795,12 +94579,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 34.27,
+      "open": 34.42,
       "high": 35.55,
       "low": 34.0,
-      "close": 35.5,
-      "volume": 9786883,
-      "vwap": 35.26
+      "close": 35.51,
+      "volume": 9916809,
+      "vwap": 35.24
     }
   ],
   "CME": [
@@ -99011,12 +96795,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 319.0,
+      "open": 318.42,
       "high": 321.4,
       "low": 316.76,
-      "close": 317.11,
-      "volume": 1584271,
-      "vwap": 318.38
+      "close": 317.08,
+      "volume": 1584331,
+      "vwap": 318.02
     }
   ],
   "CODI": [
@@ -101227,12 +99011,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 14.74,
-      "high": 14.74,
+      "open": 14.82,
+      "high": 14.86,
       "low": 14.21,
       "close": 14.36,
-      "volume": 964058,
-      "vwap": 14.35
+      "volume": 964063,
+      "vwap": 14.37
     }
   ],
   "COGT": [
@@ -103443,12 +101227,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 38.89,
-      "high": 39.38,
-      "low": 38.31,
-      "close": 39.11,
-      "volume": 2835146,
-      "vwap": 38.83
+      "open": 39.07,
+      "high": 39.4,
+      "low": 38.01,
+      "close": 39.08,
+      "volume": 2835809,
+      "vwap": 38.77
     }
   ],
   "CR": [
@@ -105659,12 +103443,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 222.03,
-      "high": 230.16,
-      "low": 221.68,
-      "close": 229.75,
-      "volume": 424422,
-      "vwap": 228.14
+      "open": 221.5,
+      "high": 230.22,
+      "low": 220.74,
+      "close": 229.53,
+      "volume": 424444,
+      "vwap": 227.82
     }
   ],
   "CRWD": [
@@ -107875,12 +105659,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 260.74,
-      "high": 278.23,
-      "low": 260.12,
-      "close": 271.5,
-      "volume": 22982907,
-      "vwap": 272.09
+      "open": 260.75,
+      "high": 278.37,
+      "low": 259.67,
+      "close": 271.62,
+      "volume": 23052296,
+      "vwap": 270.66
     }
   ],
   "CTKB": [
@@ -110092,11 +107876,11 @@
     {
       "timestamp": "2026-12-03",
       "open": 6.75,
-      "high": 6.79,
+      "high": 6.89,
       "low": 6.52,
-      "close": 6.65,
-      "volume": 981585,
-      "vwap": 6.63
+      "close": 6.66,
+      "volume": 981621,
+      "vwap": 6.65
     }
   ],
   "CVLT": [
@@ -112307,12 +110091,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 168.76,
-      "high": 178.16,
-      "low": 168.76,
-      "close": 174.39,
-      "volume": 1254495,
-      "vwap": 176.03
+      "open": 165.01,
+      "high": 178.26,
+      "low": 165.01,
+      "close": 174.48,
+      "volume": 1254669,
+      "vwap": 174.98
     }
   ],
   "DCI": [
@@ -114523,12 +112307,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 90.57,
-      "high": 92.92,
-      "low": 89.77,
+      "open": 90.85,
+      "high": 92.96,
+      "low": 89.55,
       "close": 92.15,
-      "volume": 1380334,
-      "vwap": 92.15
+      "volume": 1380339,
+      "vwap": 92.12
     }
   ],
   "DIS": [
@@ -116739,12 +114523,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 129.74,
-      "high": 130.86,
-      "low": 129.41,
-      "close": 129.99,
-      "volume": 11857560,
-      "vwap": 130.1
+      "open": 129.65,
+      "high": 130.96,
+      "low": 129.36,
+      "close": 129.95,
+      "volume": 12283309,
+      "vwap": 130.01
     }
   ],
   "DKS": [
@@ -118955,12 +116739,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 146.43,
-      "high": 148.78,
-      "low": 146.43,
-      "close": 147.82,
-      "volume": 1382923,
-      "vwap": 147.89
+      "open": 144.85,
+      "high": 148.93,
+      "low": 144.35,
+      "close": 147.78,
+      "volume": 1384903,
+      "vwap": 147.81
     }
   ],
   "DLTR": [
@@ -121172,11 +118956,11 @@
     {
       "timestamp": "2026-12-03",
       "open": 145.13,
-      "high": 148.69,
-      "low": 144.41,
-      "close": 148.39,
-      "volume": 1820717,
-      "vwap": 146.89
+      "high": 148.73,
+      "low": 144.25,
+      "close": 148.4,
+      "volume": 1820767,
+      "vwap": 147.32
     }
   ],
   "DSGR": [
@@ -127758,10 +125542,10 @@
       "timestamp": "2026-12-03",
       "open": 26.83,
       "high": 27.56,
-      "low": 26.73,
+      "low": 26.71,
       "close": 27.27,
-      "volume": 8964599,
-      "vwap": 27.27
+      "volume": 8964723,
+      "vwap": 27.29
     }
   ],
   "EMBC": [
@@ -129972,11 +127756,11 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 7.84,
-      "high": 7.84,
-      "low": 7.08,
-      "close": 7.21,
-      "volume": 1185826,
+      "open": 7.91,
+      "high": 7.99,
+      "low": 7.07,
+      "close": 7.22,
+      "volume": 1186753,
       "vwap": 7.29
     }
   ],
@@ -132188,12 +129972,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 101.82,
-      "high": 102.55,
-      "low": 101.11,
+      "open": 101.98,
+      "high": 102.63,
+      "low": 101.02,
       "close": 101.11,
-      "volume": 306645,
-      "vwap": 102.0
+      "volume": 306648,
+      "vwap": 101.52
     }
   ],
   "FLYW": [
@@ -134404,12 +132188,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 23.15,
-      "high": 23.38,
-      "low": 22.98,
-      "close": 23.31,
-      "volume": 3952631,
-      "vwap": 23.18
+      "open": 23.14,
+      "high": 23.41,
+      "low": 22.97,
+      "close": 23.29,
+      "volume": 3953051,
+      "vwap": 23.2
     }
   ],
   "FSCO": [
@@ -136620,12 +134404,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 5.16,
+      "open": 5.14,
       "high": 5.17,
       "low": 5.09,
-      "close": 5.17,
-      "volume": 747194,
-      "vwap": 5.13
+      "close": 5.16,
+      "volume": 750880,
+      "vwap": 5.14
     }
   ],
   "FTNT": [
@@ -138836,12 +136620,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 157.76,
-      "high": 170.23,
+      "open": 159.03,
+      "high": 170.31,
       "low": 157.76,
-      "close": 164.5,
-      "volume": 10483512,
-      "vwap": 165.75
+      "close": 164.58,
+      "volume": 10565858,
+      "vwap": 165.5
     }
   ],
   "FWRD": [
@@ -141052,12 +138836,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 23.03,
+      "open": 23.0,
       "high": 23.58,
-      "low": 22.7,
-      "close": 23.3,
-      "volume": 503051,
-      "vwap": 23.28
+      "low": 22.62,
+      "close": 23.33,
+      "volume": 503057,
+      "vwap": 23.24
     }
   ],
   "G": [
@@ -143268,12 +141052,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 44.63,
+      "open": 44.78,
       "high": 45.26,
-      "low": 44.4,
+      "low": 44.37,
       "close": 45.23,
-      "volume": 2592248,
-      "vwap": 44.86
+      "volume": 2592276,
+      "vwap": 44.97
     }
   ],
   "GBTG": [
@@ -147277,12 +145061,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 14.61,
-      "high": 15.25,
-      "low": 14.61,
-      "close": 14.73,
-      "volume": 3378616,
-      "vwap": 15.02
+      "open": 14.8,
+      "high": 15.26,
+      "low": 14.5,
+      "close": 14.72,
+      "volume": 3391251,
+      "vwap": 14.91
     }
   ],
   "GFF": [
@@ -149493,12 +147277,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 106.57,
-      "high": 107.18,
-      "low": 105.12,
-      "close": 106.25,
-      "volume": 288416,
-      "vwap": 105.68
+      "open": 106.25,
+      "high": 107.19,
+      "low": 104.92,
+      "close": 106.18,
+      "volume": 298515,
+      "vwap": 106.01
     }
   ],
   "GLOB": [
@@ -151709,12 +149493,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 46.61,
+      "open": 46.29,
       "high": 46.61,
-      "low": 44.97,
-      "close": 45.9,
-      "volume": 1272631,
-      "vwap": 45.67
+      "low": 44.88,
+      "close": 45.93,
+      "volume": 1272671,
+      "vwap": 45.77
     }
   ],
   "GME": [
@@ -153925,12 +151709,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 25.14,
-      "high": 25.49,
-      "low": 24.95,
+      "open": 25.12,
+      "high": 25.5,
+      "low": 24.93,
       "close": 25.43,
-      "volume": 5368581,
-      "vwap": 25.28
+      "volume": 5379558,
+      "vwap": 25.29
     }
   ],
   "GRDN": [
@@ -156141,12 +153925,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 51.85,
-      "high": 53.18,
+      "open": 51.56,
+      "high": 53.28,
       "low": 50.75,
-      "close": 52.81,
-      "volume": 559810,
-      "vwap": 52.31
+      "close": 52.94,
+      "volume": 559828,
+      "vwap": 52.42
     }
   ],
   "HON": [
@@ -158357,12 +156141,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 232.69,
-      "high": 238.4,
-      "low": 232.13,
-      "close": 237.24,
-      "volume": 3152189,
-      "vwap": 236.96
+      "open": 232.89,
+      "high": 238.45,
+      "low": 232.0,
+      "close": 237.32,
+      "volume": 3163707,
+      "vwap": 236.82
     }
   ],
   "HZO": [
@@ -162762,12 +160546,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 264.88,
-      "high": 277.58,
-      "low": 261.6,
-      "close": 274.83,
-      "volume": 13448352,
-      "vwap": 272.39
+      "open": 265.0,
+      "high": 277.6,
+      "low": 261.16,
+      "close": 274.67,
+      "volume": 13613096,
+      "vwap": 271.67
     }
   ],
   "KNTK": [
@@ -164978,12 +162762,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 59.44,
-      "high": 59.7,
+      "open": 59.54,
+      "high": 60.0,
       "low": 58.12,
-      "close": 58.19,
-      "volume": 2631779,
-      "vwap": 58.7
+      "close": 58.16,
+      "volume": 2631781,
+      "vwap": 58.75
     }
   ],
   "KRSA": [
@@ -165529,12 +163313,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 41.7,
+      "open": 42.0,
       "high": 44.19,
-      "low": 41.7,
-      "close": 42.83,
-      "volume": 260770,
-      "vwap": 43.15
+      "low": 41.12,
+      "close": 42.95,
+      "volume": 260772,
+      "vwap": 43.06
     }
   ],
   "KSS": [
@@ -167745,11 +165529,11 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 26.38,
+      "open": 26.32,
       "high": 27.14,
       "low": 25.86,
       "close": 27.14,
-      "volume": 2967863,
+      "volume": 2968521,
       "vwap": 26.72
     }
   ],
@@ -169961,12 +167745,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 24.05,
-      "high": 24.19,
-      "low": 23.29,
-      "close": 23.48,
-      "volume": 5863248,
-      "vwap": 23.55
+      "open": 24.04,
+      "high": 24.31,
+      "low": 23.28,
+      "close": 23.49,
+      "volume": 5863743,
+      "vwap": 23.58
     }
   ],
   "KYMR": [
@@ -172177,12 +169961,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 177.9,
-      "high": 182.19,
-      "low": 175.23,
-      "close": 178.75,
-      "volume": 1761626,
-      "vwap": 179.58
+      "open": 178.0,
+      "high": 182.26,
+      "low": 175.15,
+      "close": 178.72,
+      "volume": 1762543,
+      "vwap": 179.35
     }
   ],
   "LIN": [
@@ -174393,12 +172177,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 518.11,
-      "high": 529.95,
-      "low": 518.07,
-      "close": 528.1,
-      "volume": 1710015,
-      "vwap": 527.73
+      "open": 517.6,
+      "high": 530.04,
+      "low": 517.6,
+      "close": 528.14,
+      "volume": 1915251,
+      "vwap": 527.75
     }
   ],
   "LIND": [
@@ -176609,12 +174393,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 40.47,
+      "open": 40.37,
       "high": 40.5,
-      "low": 40.37,
-      "close": 40.4,
-      "volume": 4977358,
-      "vwap": 40.42
+      "low": 40.36,
+      "close": 40.41,
+      "volume": 4986290,
+      "vwap": 40.4
     }
   ],
   "LLYVA": [
@@ -178825,12 +176609,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 110.65,
-      "high": 111.2,
-      "low": 110.65,
-      "close": 111.2,
-      "volume": 103635,
-      "vwap": 110.98
+      "open": 110.07,
+      "high": 111.41,
+      "low": 109.64,
+      "close": 111.05,
+      "volume": 103908,
+      "vwap": 110.89
     }
   ],
   "LLYVK": [
@@ -181041,12 +178825,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 112.34,
-      "high": 113.48,
-      "low": 112.21,
-      "close": 113.25,
-      "volume": 277022,
-      "vwap": 113.04
+      "open": 112.64,
+      "high": 113.54,
+      "low": 111.62,
+      "close": 113.24,
+      "volume": 453834,
+      "vwap": 113.1
     }
   ],
   "LNTH": [
@@ -183257,12 +181041,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 101.82,
-      "high": 102.31,
-      "low": 101.74,
-      "close": 102.31,
-      "volume": 595817,
-      "vwap": 101.94
+      "open": 101.8,
+      "high": 102.33,
+      "low": 101.73,
+      "close": 102.33,
+      "volume": 595851,
+      "vwap": 102.03
     }
   ],
   "LSCC": [
@@ -185473,12 +183257,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 138.25,
-      "high": 155.58,
-      "low": 138.25,
-      "close": 143.95,
-      "volume": 11126676,
-      "vwap": 145.91
+      "open": 138.83,
+      "high": 155.74,
+      "low": 138.0,
+      "close": 143.97,
+      "volume": 11133776,
+      "vwap": 145.44
     }
   ],
   "LXP": [
@@ -189698,12 +187482,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 13.24,
+      "open": 13.06,
       "high": 13.64,
-      "low": 13.23,
-      "close": 13.58,
-      "volume": 331010,
-      "vwap": 13.43
+      "low": 13.02,
+      "close": 13.6,
+      "volume": 331012,
+      "vwap": 13.49
     }
   ],
   "MGEE": [
@@ -191914,12 +189698,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 80.08,
+      "open": 79.43,
       "high": 80.08,
-      "low": 79.68,
-      "close": 79.68,
-      "volume": 143003,
-      "vwap": 79.74
+      "low": 79.05,
+      "close": 79.79,
+      "volume": 143005,
+      "vwap": 79.65
     }
   ],
   "MIRM": [
@@ -194130,12 +191914,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 107.12,
-      "high": 107.99,
-      "low": 105.86,
-      "close": 105.98,
-      "volume": 516389,
-      "vwap": 106.82
+      "open": 107.73,
+      "high": 108.18,
+      "low": 105.85,
+      "close": 105.91,
+      "volume": 516391,
+      "vwap": 106.55
     }
   ],
   "MKTX": [
@@ -196346,12 +194130,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 165.65,
-      "high": 165.78,
-      "low": 165.62,
-      "close": 165.68,
-      "volume": 491023,
-      "vwap": 165.69
+      "open": 165.56,
+      "high": 165.8,
+      "low": 165.56,
+      "close": 165.72,
+      "volume": 491025,
+      "vwap": 165.7
     }
   ],
   "MWH": [
@@ -198193,12 +195977,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 31.43,
+      "open": 31.78,
       "high": 32.66,
-      "low": 31.25,
-      "close": 31.57,
-      "volume": 2298990,
-      "vwap": 31.86
+      "low": 31.2,
+      "close": 31.61,
+      "volume": 2300183,
+      "vwap": 31.81
     }
   ],
   "NABL": [
@@ -200409,12 +198193,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 5.1,
+      "open": 5.12,
       "high": 5.62,
       "low": 5.1,
-      "close": 5.54,
-      "volume": 5043508,
-      "vwap": 5.49
+      "close": 5.53,
+      "volume": 5047172,
+      "vwap": 5.5
     }
   ],
   "NATL": [
@@ -202625,11 +200409,11 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 49.1,
-      "high": 49.44,
-      "low": 49.04,
-      "close": 49.26,
-      "volume": 987049,
+      "open": 49.29,
+      "high": 49.45,
+      "low": 48.91,
+      "close": 49.24,
+      "volume": 987419,
       "vwap": 49.23
     }
   ],
@@ -204841,12 +202625,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 29.57,
-      "high": 30.5,
-      "low": 29.32,
-      "close": 30.17,
-      "volume": 3849295,
-      "vwap": 30.16
+      "open": 29.38,
+      "high": 30.53,
+      "low": 29.25,
+      "close": 30.18,
+      "volume": 3849344,
+      "vwap": 30.17
     }
   ],
   "NCLH": [
@@ -207057,12 +204841,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 18.98,
-      "high": 19.31,
-      "low": 18.66,
+      "open": 18.99,
+      "high": 19.32,
+      "low": 18.65,
       "close": 19.14,
-      "volume": 14215205,
-      "vwap": 19.15
+      "volume": 14221060,
+      "vwap": 19.17
     }
   ],
   "NET": [
@@ -209273,12 +207057,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 366.93,
-      "high": 388.94,
-      "low": 364.25,
-      "close": 373.66,
-      "volume": 9904817,
-      "vwap": 378.78
+      "open": 368.0,
+      "high": 389.0,
+      "low": 363.09,
+      "close": 373.65,
+      "volume": 9933287,
+      "vwap": 376.66
     }
   ],
   "NPK": [
@@ -211489,12 +209273,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 165.19,
-      "high": 167.26,
-      "low": 164.56,
-      "close": 167.26,
-      "volume": 115617,
-      "vwap": 165.33
+      "open": 163.31,
+      "high": 167.72,
+      "low": 163.31,
+      "close": 166.58,
+      "volume": 115618,
+      "vwap": 166.17
     }
   ],
   "NTSK": [
@@ -213705,12 +211489,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 31.59,
-      "high": 37.24,
-      "low": 31.59,
-      "close": 37.04,
-      "volume": 28262661,
-      "vwap": 36.33
+      "open": 31.51,
+      "high": 37.25,
+      "low": 31.51,
+      "close": 37.03,
+      "volume": 29016088,
+      "vwap": 36.19
     }
   ],
   "OCTV": [
@@ -214895,12 +212679,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 22.51,
-      "high": 22.94,
-      "low": 22.32,
+      "open": 22.55,
+      "high": 22.95,
+      "low": 22.26,
       "close": 22.53,
-      "volume": 1784029,
-      "vwap": 22.66
+      "volume": 1784030,
+      "vwap": 22.64
     }
   ],
   "OGS": [
@@ -217111,12 +214895,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 85.58,
+      "open": 85.16,
       "high": 85.88,
-      "low": 84.4,
-      "close": 85.53,
-      "volume": 809364,
-      "vwap": 85.12
+      "low": 84.37,
+      "close": 85.55,
+      "volume": 809373,
+      "vwap": 85.21
     }
   ],
   "OKTA": [
@@ -219327,12 +217111,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 229.0,
-      "high": 244.61,
-      "low": 229.0,
-      "close": 232.02,
-      "volume": 6008026,
-      "vwap": 236.88
+      "open": 229.57,
+      "high": 244.99,
+      "low": 228.56,
+      "close": 232.17,
+      "volume": 6019768,
+      "vwap": 236.14
     }
   ],
   "PANW": [
@@ -221543,12 +219327,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 446.31,
-      "high": 474.19,
-      "low": 445.95,
-      "close": 461.95,
-      "volume": 19994500,
-      "vwap": 465.72
+      "open": 446.39,
+      "high": 474.29,
+      "low": 444.91,
+      "close": 461.91,
+      "volume": 20055940,
+      "vwap": 463.46
     }
   ],
   "PI": [
@@ -223759,12 +221543,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 186.5,
-      "high": 195.9,
-      "low": 186.05,
-      "close": 195.11,
-      "volume": 557507,
-      "vwap": 192.98
+      "open": 190.0,
+      "high": 197.19,
+      "low": 185.11,
+      "close": 195.73,
+      "volume": 557561,
+      "vwap": 194.1
     }
   ],
   "PII": [
@@ -225975,12 +223759,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 63.88,
-      "high": 64.0,
-      "low": 61.12,
-      "close": 61.12,
-      "volume": 1082753,
-      "vwap": 61.84
+      "open": 63.63,
+      "high": 64.16,
+      "low": 61.09,
+      "close": 61.25,
+      "volume": 1085447,
+      "vwap": 61.75
     }
   ],
   "PLMR": [
@@ -228191,12 +225975,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 164.91,
-      "high": 168.18,
-      "low": 163.41,
-      "close": 167.92,
-      "volume": 277309,
-      "vwap": 166.6
+      "open": 165.2,
+      "high": 168.28,
+      "low": 163.28,
+      "close": 167.91,
+      "volume": 277311,
+      "vwap": 166.8
     }
   ],
   "PLUS": [
@@ -230407,2228 +228191,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 100.75,
-      "high": 104.53,
-      "low": 100.43,
-      "close": 103.62,
-      "volume": 398387,
-      "vwap": 103.28
-    }
-  ],
-  "PNRG": [
-    {
-      "timestamp": "2025-12-11",
-      "open": 190.0,
-      "high": 192.51,
-      "low": 184.34,
-      "close": 184.51,
-      "volume": 32720,
-      "vwap": 187.92
-    },
-    {
-      "timestamp": "2025-12-12",
-      "open": 186.75,
-      "high": 186.96,
-      "low": 172.41,
-      "close": 173.34,
-      "volume": 55836,
-      "vwap": 179.68
-    },
-    {
-      "timestamp": "2025-12-15",
-      "open": 173.51,
-      "high": 175.53,
-      "low": 165.52,
-      "close": 167.08,
-      "volume": 47695,
-      "vwap": 169.99
-    },
-    {
-      "timestamp": "2025-12-16",
-      "open": 164.1,
-      "high": 167.4,
-      "low": 162.83,
-      "close": 166.21,
-      "volume": 22036,
-      "vwap": 165.13
-    },
-    {
-      "timestamp": "2025-12-17",
-      "open": 167.83,
-      "high": 170.17,
-      "low": 165.3,
-      "close": 169.15,
-      "volume": 45294,
-      "vwap": 168.34
-    },
-    {
-      "timestamp": "2025-12-18",
-      "open": 167.74,
-      "high": 168.81,
-      "low": 165.6,
-      "close": 167.16,
-      "volume": 35772,
-      "vwap": 167.23
-    },
-    {
-      "timestamp": "2025-12-19",
-      "open": 167.81,
-      "high": 175.65,
-      "low": 167.42,
-      "close": 168.45,
-      "volume": 116878,
-      "vwap": 171.22
-    },
-    {
-      "timestamp": "2025-12-22",
-      "open": 170.73,
-      "high": 177.93,
-      "low": 170.73,
-      "close": 177.7,
-      "volume": 74606,
-      "vwap": 175.29
-    },
-    {
-      "timestamp": "2025-12-23",
-      "open": 176.89,
-      "high": 180.69,
-      "low": 176.39,
-      "close": 177.12,
-      "volume": 50858,
-      "vwap": 178.45
-    },
-    {
-      "timestamp": "2025-12-24",
-      "open": 178.63,
-      "high": 183.24,
-      "low": 175.67,
-      "close": 180.91,
-      "volume": 16678,
-      "vwap": 180.51
-    },
-    {
-      "timestamp": "2025-12-26",
-      "open": 178.87,
-      "high": 183.82,
-      "low": 173.8,
-      "close": 175.64,
-      "volume": 109243,
-      "vwap": 177.28
-    },
-    {
-      "timestamp": "2025-12-29",
-      "open": 181.0,
-      "high": 182.93,
-      "low": 177.87,
-      "close": 177.93,
-      "volume": 32274,
-      "vwap": 180.43
-    },
-    {
-      "timestamp": "2025-12-30",
-      "open": 178.12,
-      "high": 180.78,
-      "low": 175.57,
-      "close": 176.39,
-      "volume": 46434,
-      "vwap": 178.47
-    },
-    {
-      "timestamp": "2025-12-31",
-      "open": 177.91,
-      "high": 180.46,
-      "low": 170.46,
-      "close": 171.0,
-      "volume": 95053,
-      "vwap": 173.93
-    },
-    {
-      "timestamp": "2026-01-02",
-      "open": 171.01,
-      "high": 179.32,
-      "low": 169.41,
-      "close": 179.05,
-      "volume": 74628,
-      "vwap": 174.98
-    },
-    {
-      "timestamp": "2026-01-05",
-      "open": 181.03,
-      "high": 181.03,
-      "low": 169.08,
-      "close": 172.7,
-      "volume": 93008,
-      "vwap": 172.44
-    },
-    {
-      "timestamp": "2026-01-06",
-      "open": 165.06,
-      "high": 174.37,
-      "low": 165.06,
-      "close": 165.62,
-      "volume": 95520,
-      "vwap": 169.14
-    },
-    {
-      "timestamp": "2026-01-07",
-      "open": 167.78,
-      "high": 171.05,
-      "low": 163.39,
-      "close": 165.27,
-      "volume": 49283,
-      "vwap": 165.72
-    },
-    {
-      "timestamp": "2026-01-08",
-      "open": 163.2,
-      "high": 167.11,
-      "low": 163.2,
-      "close": 166.0,
-      "volume": 38771,
-      "vwap": 165.27
-    },
-    {
-      "timestamp": "2026-01-09",
-      "open": 170.12,
-      "high": 176.91,
-      "low": 166.22,
-      "close": 175.73,
-      "volume": 108544,
-      "vwap": 173.06
-    },
-    {
-      "timestamp": "2026-01-12",
-      "open": 175.85,
-      "high": 184.82,
-      "low": 175.85,
-      "close": 182.2,
-      "volume": 44176,
-      "vwap": 181.69
-    },
-    {
-      "timestamp": "2026-01-13",
-      "open": 179.55,
-      "high": 186.69,
-      "low": 178.94,
-      "close": 179.35,
-      "volume": 68615,
-      "vwap": 182.1
-    },
-    {
-      "timestamp": "2026-01-14",
-      "open": 180.0,
-      "high": 186.0,
-      "low": 176.94,
-      "close": 178.12,
-      "volume": 45586,
-      "vwap": 182.09
-    },
-    {
-      "timestamp": "2026-01-15",
-      "open": 176.56,
-      "high": 176.86,
-      "low": 169.58,
-      "close": 171.3,
-      "volume": 49187,
-      "vwap": 173.9
-    },
-    {
-      "timestamp": "2026-01-16",
-      "open": 171.49,
-      "high": 175.42,
-      "low": 168.44,
-      "close": 169.3,
-      "volume": 31106,
-      "vwap": 171.45
-    },
-    {
-      "timestamp": "2026-01-20",
-      "open": 167.99,
-      "high": 172.7,
-      "low": 163.26,
-      "close": 171.79,
-      "volume": 70180,
-      "vwap": 170.82
-    },
-    {
-      "timestamp": "2026-01-21",
-      "open": 174.17,
-      "high": 178.12,
-      "low": 173.16,
-      "close": 177.16,
-      "volume": 86216,
-      "vwap": 175.87
-    },
-    {
-      "timestamp": "2026-01-22",
-      "open": 177.72,
-      "high": 179.06,
-      "low": 168.14,
-      "close": 168.54,
-      "volume": 39007,
-      "vwap": 173.17
-    },
-    {
-      "timestamp": "2026-01-23",
-      "open": 172.75,
-      "high": 177.83,
-      "low": 171.34,
-      "close": 171.95,
-      "volume": 28514,
-      "vwap": 173.86
-    },
-    {
-      "timestamp": "2026-01-26",
-      "open": 172.26,
-      "high": 173.31,
-      "low": 169.28,
-      "close": 172.01,
-      "volume": 56211,
-      "vwap": 171.97
-    },
-    {
-      "timestamp": "2026-01-27",
-      "open": 173.34,
-      "high": 177.85,
-      "low": 173.34,
-      "close": 175.98,
-      "volume": 29687,
-      "vwap": 175.33
-    },
-    {
-      "timestamp": "2026-01-28",
-      "open": 175.95,
-      "high": 183.2,
-      "low": 175.89,
-      "close": 182.17,
-      "volume": 46346,
-      "vwap": 180.42
-    },
-    {
-      "timestamp": "2026-01-29",
-      "open": 185.0,
-      "high": 192.0,
-      "low": 182.18,
-      "close": 182.98,
-      "volume": 65784,
-      "vwap": 185.71
-    },
-    {
-      "timestamp": "2026-01-30",
-      "open": 181.62,
-      "high": 184.35,
-      "low": 178.72,
-      "close": 183.09,
-      "volume": 56689,
-      "vwap": 181.8
-    },
-    {
-      "timestamp": "2026-02-02",
-      "open": 178.85,
-      "high": 181.2,
-      "low": 171.09,
-      "close": 175.2,
-      "volume": 58159,
-      "vwap": 174.97
-    },
-    {
-      "timestamp": "2026-02-03",
-      "open": 176.27,
-      "high": 181.63,
-      "low": 173.49,
-      "close": 181.3,
-      "volume": 58190,
-      "vwap": 177.86
-    },
-    {
-      "timestamp": "2026-02-04",
-      "open": 181.73,
-      "high": 191.65,
-      "low": 181.26,
-      "close": 191.0,
-      "volume": 38025,
-      "vwap": 186.55
-    },
-    {
-      "timestamp": "2026-02-05",
-      "open": 188.16,
-      "high": 190.0,
-      "low": 182.98,
-      "close": 190.0,
-      "volume": 67475,
-      "vwap": 186.57
-    },
-    {
-      "timestamp": "2026-02-06",
-      "open": 191.25,
-      "high": 195.76,
-      "low": 188.97,
-      "close": 193.03,
-      "volume": 45420,
-      "vwap": 192.57
-    },
-    {
-      "timestamp": "2026-02-09",
-      "open": 194.95,
-      "high": 202.82,
-      "low": 192.97,
-      "close": 192.97,
-      "volume": 47880,
-      "vwap": 197.99
-    },
-    {
-      "timestamp": "2026-02-10",
-      "open": 192.32,
-      "high": 193.21,
-      "low": 184.54,
-      "close": 189.6,
-      "volume": 94194,
-      "vwap": 189.69
-    },
-    {
-      "timestamp": "2026-02-11",
-      "open": 191.53,
-      "high": 199.85,
-      "low": 191.53,
-      "close": 197.2,
-      "volume": 84124,
-      "vwap": 195.3
-    },
-    {
-      "timestamp": "2026-02-12",
-      "open": 196.68,
-      "high": 196.68,
-      "low": 172.58,
-      "close": 175.3,
-      "volume": 50661,
-      "vwap": 182.39
-    },
-    {
-      "timestamp": "2026-02-13",
-      "open": 175.0,
-      "high": 179.63,
-      "low": 171.86,
-      "close": 171.91,
-      "volume": 22009,
-      "vwap": 175.38
-    },
-    {
-      "timestamp": "2026-02-17",
-      "open": 174.18,
-      "high": 179.99,
-      "low": 167.25,
-      "close": 167.5,
-      "volume": 41937,
-      "vwap": 169.94
-    },
-    {
-      "timestamp": "2026-02-18",
-      "open": 170.48,
-      "high": 174.66,
-      "low": 170.29,
-      "close": 173.69,
-      "volume": 40510,
-      "vwap": 172.74
-    },
-    {
-      "timestamp": "2026-02-19",
-      "open": 174.57,
-      "high": 184.49,
-      "low": 172.57,
-      "close": 182.53,
-      "volume": 69371,
-      "vwap": 181.44
-    },
-    {
-      "timestamp": "2026-02-20",
-      "open": 179.32,
-      "high": 189.25,
-      "low": 175.38,
-      "close": 188.04,
-      "volume": 69962,
-      "vwap": 183.95
-    },
-    {
-      "timestamp": "2026-02-23",
-      "open": 189.44,
-      "high": 192.31,
-      "low": 182.42,
-      "close": 183.98,
-      "volume": 38920,
-      "vwap": 186.08
-    },
-    {
-      "timestamp": "2026-02-24",
-      "open": 185.05,
-      "high": 189.2,
-      "low": 179.6,
-      "close": 183.72,
-      "volume": 35699,
-      "vwap": 185.61
-    },
-    {
-      "timestamp": "2026-02-25",
-      "open": 188.41,
-      "high": 188.41,
-      "low": 180.22,
-      "close": 183.9,
-      "volume": 41189,
-      "vwap": 183.62
-    },
-    {
-      "timestamp": "2026-02-26",
-      "open": 181.22,
-      "high": 186.1,
-      "low": 177.6,
-      "close": 183.3,
-      "volume": 28735,
-      "vwap": 183.86
-    },
-    {
-      "timestamp": "2026-02-27",
-      "open": 184.7,
-      "high": 198.9,
-      "low": 183.0,
-      "close": 198.9,
-      "volume": 45796,
-      "vwap": 192.61
-    },
-    {
-      "timestamp": "2026-03-02",
-      "open": 204.31,
-      "high": 207.0,
-      "low": 201.45,
-      "close": 205.68,
-      "volume": 90859,
-      "vwap": 204.0
-    },
-    {
-      "timestamp": "2026-03-03",
-      "open": 206.09,
-      "high": 208.51,
-      "low": 200.0,
-      "close": 201.45,
-      "volume": 25816,
-      "vwap": 203.56
-    },
-    {
-      "timestamp": "2026-03-04",
-      "open": 198.83,
-      "high": 204.01,
-      "low": 194.87,
-      "close": 203.87,
-      "volume": 66753,
-      "vwap": 201.36
-    },
-    {
-      "timestamp": "2026-03-05",
-      "open": 205.5,
-      "high": 216.0,
-      "low": 205.5,
-      "close": 210.28,
-      "volume": 73889,
-      "vwap": 210.3
-    },
-    {
-      "timestamp": "2026-03-06",
-      "open": 211.95,
-      "high": 213.2,
-      "low": 207.1,
-      "close": 208.09,
-      "volume": 61246,
-      "vwap": 209.72
-    },
-    {
-      "timestamp": "2026-03-09",
-      "open": 209.98,
-      "high": 212.99,
-      "low": 199.42,
-      "close": 201.69,
-      "volume": 22369,
-      "vwap": 206.4
-    },
-    {
-      "timestamp": "2026-03-10",
-      "open": 199.7,
-      "high": 210.0,
-      "low": 199.7,
-      "close": 202.4,
-      "volume": 31391,
-      "vwap": 205.12
-    },
-    {
-      "timestamp": "2026-03-11",
-      "open": 201.27,
-      "high": 212.65,
-      "low": 195.64,
-      "close": 210.42,
-      "volume": 26859,
-      "vwap": 205.85
-    },
-    {
-      "timestamp": "2026-03-12",
-      "open": 209.99,
-      "high": 218.9,
-      "low": 208.51,
-      "close": 211.99,
-      "volume": 63749,
-      "vwap": 213.81
-    },
-    {
-      "timestamp": "2026-03-13",
-      "open": 210.52,
-      "high": 210.52,
-      "low": 205.66,
-      "close": 205.66,
-      "volume": 26904,
-      "vwap": 208.15
-    },
-    {
-      "timestamp": "2026-03-16",
-      "open": 207.3,
-      "high": 212.99,
-      "low": 202.2,
-      "close": 207.24,
-      "volume": 25375,
-      "vwap": 208.46
-    },
-    {
-      "timestamp": "2026-03-17",
-      "open": 215.0,
-      "high": 220.85,
-      "low": 211.92,
-      "close": 212.75,
-      "volume": 45297,
-      "vwap": 214.98
-    },
-    {
-      "timestamp": "2026-03-18",
-      "open": 211.05,
-      "high": 219.51,
-      "low": 211.05,
-      "close": 218.07,
-      "volume": 49503,
-      "vwap": 215.25
-    },
-    {
-      "timestamp": "2026-03-19",
-      "open": 217.98,
-      "high": 225.0,
-      "low": 216.96,
-      "close": 218.42,
-      "volume": 57152,
-      "vwap": 218.85
-    },
-    {
-      "timestamp": "2026-03-20",
-      "open": 218.76,
-      "high": 224.2,
-      "low": 214.31,
-      "close": 215.8,
-      "volume": 91347,
-      "vwap": 217.4
-    },
-    {
-      "timestamp": "2026-03-23",
-      "open": 214.65,
-      "high": 221.44,
-      "low": 212.9,
-      "close": 219.32,
-      "volume": 34625,
-      "vwap": 216.54
-    },
-    {
-      "timestamp": "2026-03-24",
-      "open": 218.97,
-      "high": 229.32,
-      "low": 211.75,
-      "close": 224.64,
-      "volume": 43671,
-      "vwap": 225.48
-    },
-    {
-      "timestamp": "2026-03-25",
-      "open": 221.54,
-      "high": 224.49,
-      "low": 216.01,
-      "close": 223.48,
-      "volume": 21354,
-      "vwap": 222.97
-    },
-    {
-      "timestamp": "2026-03-26",
-      "open": 224.1,
-      "high": 230.0,
-      "low": 221.55,
-      "close": 227.01,
-      "volume": 22855,
-      "vwap": 226.28
-    },
-    {
-      "timestamp": "2026-03-27",
-      "open": 228.88,
-      "high": 240.42,
-      "low": 228.58,
-      "close": 240.42,
-      "volume": 62405,
-      "vwap": 233.27
-    },
-    {
-      "timestamp": "2026-03-30",
-      "open": 244.62,
-      "high": 244.62,
-      "low": 232.2,
-      "close": 235.03,
-      "volume": 30587,
-      "vwap": 235.76
-    },
-    {
-      "timestamp": "2026-03-31",
-      "open": 239.44,
-      "high": 242.11,
-      "low": 226.77,
-      "close": 232.85,
-      "volume": 103902,
-      "vwap": 235.4
-    },
-    {
-      "timestamp": "2026-04-01",
-      "open": 231.3,
-      "high": 231.3,
-      "low": 218.01,
-      "close": 229.65,
-      "volume": 74566,
-      "vwap": 226.05
-    },
-    {
-      "timestamp": "2026-04-02",
-      "open": 231.53,
-      "high": 240.0,
-      "low": 221.34,
-      "close": 234.16,
-      "volume": 87610,
-      "vwap": 236.3
-    },
-    {
-      "timestamp": "2026-04-06",
-      "open": 231.42,
-      "high": 239.15,
-      "low": 228.01,
-      "close": 238.6,
-      "volume": 149975,
-      "vwap": 235.88
-    },
-    {
-      "timestamp": "2026-04-07",
-      "open": 239.5,
-      "high": 249.5,
-      "low": 239.5,
-      "close": 244.1,
-      "volume": 194605,
-      "vwap": 245.66
-    },
-    {
-      "timestamp": "2026-04-08",
-      "open": 227.5,
-      "high": 231.71,
-      "low": 213.61,
-      "close": 230.15,
-      "volume": 199822,
-      "vwap": 223.31
-    },
-    {
-      "timestamp": "2026-04-09",
-      "open": 230.4,
-      "high": 232.8,
-      "low": 221.49,
-      "close": 223.49,
-      "volume": 101281,
-      "vwap": 228.56
-    },
-    {
-      "timestamp": "2026-04-10",
-      "open": 225.54,
-      "high": 226.45,
-      "low": 219.6,
-      "close": 220.43,
-      "volume": 140194,
-      "vwap": 222.54
-    },
-    {
-      "timestamp": "2026-04-13",
-      "open": 223.5,
-      "high": 227.0,
-      "low": 208.34,
-      "close": 217.09,
-      "volume": 124808,
-      "vwap": 216.85
-    },
-    {
-      "timestamp": "2026-04-14",
-      "open": 215.47,
-      "high": 215.47,
-      "low": 197.98,
-      "close": 198.1,
-      "volume": 59198,
-      "vwap": 204.0
-    },
-    {
-      "timestamp": "2026-04-15",
-      "open": 198.05,
-      "high": 198.56,
-      "low": 188.01,
-      "close": 192.07,
-      "volume": 41394,
-      "vwap": 191.75
-    },
-    {
-      "timestamp": "2026-04-16",
-      "open": 191.3,
-      "high": 208.91,
-      "low": 191.3,
-      "close": 206.15,
-      "volume": 45207,
-      "vwap": 203.54
-    },
-    {
-      "timestamp": "2026-04-17",
-      "open": 196.8,
-      "high": 201.73,
-      "low": 178.64,
-      "close": 200.3,
-      "volume": 81795,
-      "vwap": 193.62
-    },
-    {
-      "timestamp": "2026-04-20",
-      "open": 202.59,
-      "high": 206.38,
-      "low": 198.93,
-      "close": 199.72,
-      "volume": 44576,
-      "vwap": 202.98
-    },
-    {
-      "timestamp": "2026-04-21",
-      "open": 195.78,
-      "high": 217.5,
-      "low": 195.4,
-      "close": 214.8,
-      "volume": 131581,
-      "vwap": 211.79
-    },
-    {
-      "timestamp": "2026-04-22",
-      "open": 214.8,
-      "high": 224.87,
-      "low": 209.82,
-      "close": 222.87,
-      "volume": 96948,
-      "vwap": 221.02
-    },
-    {
-      "timestamp": "2026-04-23",
-      "open": 226.21,
-      "high": 235.75,
-      "low": 220.0,
-      "close": 234.17,
-      "volume": 61095,
-      "vwap": 231.28
-    },
-    {
-      "timestamp": "2026-04-24",
-      "open": 232.64,
-      "high": 237.6,
-      "low": 223.02,
-      "close": 230.0,
-      "volume": 89017,
-      "vwap": 232.31
-    },
-    {
-      "timestamp": "2026-04-27",
-      "open": 233.25,
-      "high": 240.5,
-      "low": 217.72,
-      "close": 219.21,
-      "volume": 69629,
-      "vwap": 229.72
-    },
-    {
-      "timestamp": "2026-04-28",
-      "open": 219.21,
-      "high": 222.57,
-      "low": 209.6,
-      "close": 211.54,
-      "volume": 70313,
-      "vwap": 216.2
-    },
-    {
-      "timestamp": "2026-04-29",
-      "open": 214.94,
-      "high": 217.35,
-      "low": 207.14,
-      "close": 214.04,
-      "volume": 83519,
-      "vwap": 212.46
-    },
-    {
-      "timestamp": "2026-04-30",
-      "open": 208.59,
-      "high": 221.59,
-      "low": 205.98,
-      "close": 221.59,
-      "volume": 27326,
-      "vwap": 215.88
-    },
-    {
-      "timestamp": "2026-05-01",
-      "open": 218.64,
-      "high": 225.78,
-      "low": 207.56,
-      "close": 216.43,
-      "volume": 54822,
-      "vwap": 219.26
-    },
-    {
-      "timestamp": "2026-05-04",
-      "open": 218.87,
-      "high": 230.0,
-      "low": 215.0,
-      "close": 228.64,
-      "volume": 60346,
-      "vwap": 224.94
-    },
-    {
-      "timestamp": "2026-05-05",
-      "open": 226.23,
-      "high": 237.3,
-      "low": 224.29,
-      "close": 233.77,
-      "volume": 41616,
-      "vwap": 231.84
-    },
-    {
-      "timestamp": "2026-05-06",
-      "open": 228.71,
-      "high": 230.81,
-      "low": 215.79,
-      "close": 230.8,
-      "volume": 80815,
-      "vwap": 225.09
-    },
-    {
-      "timestamp": "2026-05-07",
-      "open": 225.21,
-      "high": 231.84,
-      "low": 221.47,
-      "close": 228.0,
-      "volume": 26673,
-      "vwap": 225.52
-    },
-    {
-      "timestamp": "2026-05-08",
-      "open": 230.64,
-      "high": 240.5,
-      "low": 224.66,
-      "close": 239.05,
-      "volume": 36567,
-      "vwap": 233.77
-    },
-    {
-      "timestamp": "2026-05-11",
-      "open": 240.96,
-      "high": 248.0,
-      "low": 236.05,
-      "close": 240.19,
-      "volume": 48865,
-      "vwap": 241.31
-    },
-    {
-      "timestamp": "2026-05-12",
-      "open": 241.51,
-      "high": 250.65,
-      "low": 230.15,
-      "close": 250.65,
-      "volume": 35088,
-      "vwap": 245.66
-    },
-    {
-      "timestamp": "2026-05-13",
-      "open": 248.4,
-      "high": 251.5,
-      "low": 236.67,
-      "close": 251.5,
-      "volume": 27491,
-      "vwap": 245.17
-    },
-    {
-      "timestamp": "2026-05-14",
-      "open": 251.34,
-      "high": 256.0,
-      "low": 248.5,
-      "close": 253.36,
-      "volume": 29460,
-      "vwap": 252.65
-    },
-    {
-      "timestamp": "2026-05-15",
-      "open": 253.74,
-      "high": 268.16,
-      "low": 253.1,
-      "close": 268.16,
-      "volume": 33083,
-      "vwap": 262.32
-    },
-    {
-      "timestamp": "2026-05-18",
-      "open": 268.16,
-      "high": 275.24,
-      "low": 268.16,
-      "close": 272.59,
-      "volume": 27762,
-      "vwap": 271.34
-    },
-    {
-      "timestamp": "2026-05-19",
-      "open": 275.86,
-      "high": 278.9,
-      "low": 262.6,
-      "close": 264.9,
-      "volume": 84467,
-      "vwap": 271.11
-    },
-    {
-      "timestamp": "2026-05-20",
-      "open": 257.39,
-      "high": 266.5,
-      "low": 234.0,
-      "close": 245.98,
-      "volume": 116248,
-      "vwap": 242.37
-    },
-    {
-      "timestamp": "2026-05-21",
-      "open": 242.66,
-      "high": 251.44,
-      "low": 238.7,
-      "close": 247.97,
-      "volume": 40270,
-      "vwap": 245.81
-    },
-    {
-      "timestamp": "2026-05-22",
-      "open": 245.65,
-      "high": 259.24,
-      "low": 245.65,
-      "close": 259.24,
-      "volume": 52162,
-      "vwap": 252.14
-    },
-    {
-      "timestamp": "2026-05-26",
-      "open": 260.49,
-      "high": 263.11,
-      "low": 247.3,
-      "close": 249.49,
-      "volume": 34301,
-      "vwap": 253.77
-    },
-    {
-      "timestamp": "2026-05-27",
-      "open": 249.29,
-      "high": 249.29,
-      "low": 232.16,
-      "close": 232.56,
-      "volume": 34080,
-      "vwap": 239.38
-    },
-    {
-      "timestamp": "2026-05-28",
-      "open": 231.8,
-      "high": 231.8,
-      "low": 176.01,
-      "close": 176.99,
-      "volume": 87627,
-      "vwap": 191.82
-    },
-    {
-      "timestamp": "2026-05-29",
-      "open": 177.01,
-      "high": 177.26,
-      "low": 156.5,
-      "close": 164.62,
-      "volume": 118541,
-      "vwap": 164.74
-    },
-    {
-      "timestamp": "2026-06-01",
-      "open": 166.96,
-      "high": 185.17,
-      "low": 166.96,
-      "close": 182.3,
-      "volume": 57726,
-      "vwap": 179.08
-    },
-    {
-      "timestamp": "2026-06-02",
-      "open": 179.57,
-      "high": 190.0,
-      "low": 179.57,
-      "close": 182.56,
-      "volume": 38894,
-      "vwap": 185.9
-    },
-    {
-      "timestamp": "2026-06-03",
-      "open": 183.58,
-      "high": 186.66,
-      "low": 179.96,
-      "close": 184.14,
-      "volume": 62493,
-      "vwap": 183.96
-    },
-    {
-      "timestamp": "2026-06-04",
-      "open": 180.25,
-      "high": 185.71,
-      "low": 180.25,
-      "close": 184.55,
-      "volume": 28418,
-      "vwap": 182.61
-    },
-    {
-      "timestamp": "2026-06-05",
-      "open": 184.49,
-      "high": 188.56,
-      "low": 182.47,
-      "close": 183.6,
-      "volume": 26857,
-      "vwap": 184.37
-    },
-    {
-      "timestamp": "2026-06-08",
-      "open": 183.6,
-      "high": 190.0,
-      "low": 183.21,
-      "close": 189.9,
-      "volume": 49345,
-      "vwap": 186.86
-    },
-    {
-      "timestamp": "2026-06-09",
-      "open": 185.4,
-      "high": 185.66,
-      "low": 179.0,
-      "close": 184.04,
-      "volume": 37778,
-      "vwap": 183.38
-    },
-    {
-      "timestamp": "2026-06-10",
-      "open": 189.76,
-      "high": 196.78,
-      "low": 189.73,
-      "close": 191.47,
-      "volume": 30267,
-      "vwap": 192.78
-    },
-    {
-      "timestamp": "2026-06-11",
-      "open": 187.02,
-      "high": 190.73,
-      "low": 184.58,
-      "close": 187.12,
-      "volume": 38699,
-      "vwap": 187.78
-    },
-    {
-      "timestamp": "2026-06-12",
-      "open": 192.98,
-      "high": 198.5,
-      "low": 187.58,
-      "close": 190.66,
-      "volume": 36177,
-      "vwap": 192.62
-    },
-    {
-      "timestamp": "2026-06-15",
-      "open": 180.96,
-      "high": 183.57,
-      "low": 171.69,
-      "close": 178.1,
-      "volume": 58511,
-      "vwap": 176.27
-    },
-    {
-      "timestamp": "2026-06-16",
-      "open": 178.1,
-      "high": 178.1,
-      "low": 170.4,
-      "close": 176.5,
-      "volume": 45559,
-      "vwap": 174.44
-    },
-    {
-      "timestamp": "2026-06-17",
-      "open": 176.91,
-      "high": 180.72,
-      "low": 174.94,
-      "close": 177.25,
-      "volume": 118064,
-      "vwap": 178.58
-    },
-    {
-      "timestamp": "2026-06-18",
-      "open": 179.34,
-      "high": 179.34,
-      "low": 170.23,
-      "close": 175.29,
-      "volume": 77426,
-      "vwap": 174.02
-    },
-    {
-      "timestamp": "2026-06-22",
-      "open": 190.5,
-      "high": 190.5,
-      "low": 171.93,
-      "close": 177.52,
-      "volume": 95082,
-      "vwap": 175.48
-    },
-    {
-      "timestamp": "2026-06-23",
-      "open": 175.46,
-      "high": 176.75,
-      "low": 167.72,
-      "close": 172.66,
-      "volume": 45166,
-      "vwap": 172.65
-    },
-    {
-      "timestamp": "2026-06-24",
-      "open": 168.02,
-      "high": 175.9,
-      "low": 167.0,
-      "close": 171.87,
-      "volume": 91177,
-      "vwap": 171.21
-    },
-    {
-      "timestamp": "2026-06-25",
-      "open": 169.6,
-      "high": 174.73,
-      "low": 167.11,
-      "close": 170.8,
-      "volume": 46020,
-      "vwap": 171.59
-    },
-    {
-      "timestamp": "2026-06-26",
-      "open": 171.46,
-      "high": 175.98,
-      "low": 168.85,
-      "close": 174.61,
-      "volume": 67317,
-      "vwap": 172.88
-    },
-    {
-      "timestamp": "2026-06-29",
-      "open": 173.89,
-      "high": 175.89,
-      "low": 167.6,
-      "close": 170.54,
-      "volume": 64106,
-      "vwap": 171.08
-    },
-    {
-      "timestamp": "2026-06-30",
-      "open": 173.1,
-      "high": 175.11,
-      "low": 161.05,
-      "close": 166.89,
-      "volume": 98963,
-      "vwap": 166.14
-    },
-    {
-      "timestamp": "2026-07-01",
-      "open": 168.55,
-      "high": 178.2,
-      "low": 168.55,
-      "close": 170.05,
-      "volume": 43165,
-      "vwap": 172.28
-    },
-    {
-      "timestamp": "2026-07-02",
-      "open": 172.34,
-      "high": 176.7,
-      "low": 171.62,
-      "close": 173.3,
-      "volume": 48692,
-      "vwap": 174.38
-    },
-    {
-      "timestamp": "2026-07-06",
-      "open": 175.48,
-      "high": 177.69,
-      "low": 172.39,
-      "close": 174.93,
-      "volume": 94101,
-      "vwap": 174.82
-    },
-    {
-      "timestamp": "2026-07-07",
-      "open": 174.81,
-      "high": 180.56,
-      "low": 174.3,
-      "close": 180.31,
-      "volume": 46080,
-      "vwap": 176.98
-    },
-    {
-      "timestamp": "2026-07-08",
-      "open": 184.0,
-      "high": 186.93,
-      "low": 175.7,
-      "close": 184.92,
-      "volume": 98888,
-      "vwap": 183.81
-    },
-    {
-      "timestamp": "2026-07-09",
-      "open": 182.19,
-      "high": 182.58,
-      "low": 177.8,
-      "close": 179.42,
-      "volume": 84725,
-      "vwap": 180.5
-    },
-    {
-      "timestamp": "2026-07-10",
-      "open": 179.82,
-      "high": 179.82,
-      "low": 170.0,
-      "close": 177.19,
-      "volume": 57348,
-      "vwap": 175.6
-    },
-    {
-      "timestamp": "2026-07-13",
-      "open": 180.99,
-      "high": 186.0,
-      "low": 180.6,
-      "close": 182.44,
-      "volume": 58827,
-      "vwap": 183.01
-    },
-    {
-      "timestamp": "2026-07-14",
-      "open": 182.02,
-      "high": 188.85,
-      "low": 182.02,
-      "close": 188.25,
-      "volume": 59138,
-      "vwap": 185.76
-    },
-    {
-      "timestamp": "2026-07-15",
-      "open": 189.72,
-      "high": 190.33,
-      "low": 183.8,
-      "close": 188.4,
-      "volume": 71744,
-      "vwap": 186.5
-    },
-    {
-      "timestamp": "2026-07-16",
-      "open": 188.32,
-      "high": 192.34,
-      "low": 185.26,
-      "close": 186.32,
-      "volume": 60262,
-      "vwap": 188.06
-    },
-    {
-      "timestamp": "2026-07-17",
-      "open": 189.2,
-      "high": 191.99,
-      "low": 182.11,
-      "close": 186.51,
-      "volume": 44456,
-      "vwap": 185.84
-    },
-    {
-      "timestamp": "2026-07-20",
-      "open": 187.77,
-      "high": 190.17,
-      "low": 182.9,
-      "close": 187.24,
-      "volume": 82074,
-      "vwap": 187.02
-    },
-    {
-      "timestamp": "2026-07-21",
-      "open": 187.41,
-      "high": 191.25,
-      "low": 185.66,
-      "close": 189.86,
-      "volume": 84273,
-      "vwap": 189.47
-    },
-    {
-      "timestamp": "2026-07-22",
-      "open": 192.74,
-      "high": 198.56,
-      "low": 190.53,
-      "close": 193.4,
-      "volume": 85606,
-      "vwap": 195.66
-    },
-    {
-      "timestamp": "2026-07-23",
-      "open": 196.49,
-      "high": 198.75,
-      "low": 189.08,
-      "close": 190.24,
-      "volume": 101403,
-      "vwap": 192.21
-    },
-    {
-      "timestamp": "2026-07-24",
-      "open": 187.62,
-      "high": 190.18,
-      "low": 185.7,
-      "close": 187.2,
-      "volume": 28914,
-      "vwap": 187.75
-    },
-    {
-      "timestamp": "2026-07-27",
-      "open": 185.48,
-      "high": 185.48,
-      "low": 179.94,
-      "close": 181.97,
-      "volume": 91515,
-      "vwap": 183.07
-    },
-    {
-      "timestamp": "2026-07-28",
-      "open": 181.81,
-      "high": 186.6,
-      "low": 178.1,
-      "close": 180.65,
-      "volume": 63027,
-      "vwap": 182.04
-    },
-    {
-      "timestamp": "2026-07-29",
-      "open": 187.59,
-      "high": 189.5,
-      "low": 180.24,
-      "close": 184.36,
-      "volume": 74595,
-      "vwap": 184.84
-    },
-    {
-      "timestamp": "2026-07-30",
-      "open": 186.69,
-      "high": 186.69,
-      "low": 178.25,
-      "close": 180.66,
-      "volume": 77101,
-      "vwap": 181.33
-    },
-    {
-      "timestamp": "2026-07-31",
-      "open": 181.57,
-      "high": 185.82,
-      "low": 180.23,
-      "close": 184.1,
-      "volume": 87686,
-      "vwap": 183.1
-    },
-    {
-      "timestamp": "2026-08-03",
-      "open": 181.02,
-      "high": 191.02,
-      "low": 179.3,
-      "close": 185.64,
-      "volume": 92526,
-      "vwap": 183.13
-    },
-    {
-      "timestamp": "2026-08-04",
-      "open": 181.01,
-      "high": 187.89,
-      "low": 181.01,
-      "close": 186.48,
-      "volume": 77690,
-      "vwap": 185.57
-    },
-    {
-      "timestamp": "2026-08-05",
-      "open": 183.66,
-      "high": 188.54,
-      "low": 180.41,
-      "close": 186.69,
-      "volume": 80290,
-      "vwap": 184.85
-    },
-    {
-      "timestamp": "2026-08-06",
-      "open": 188.04,
-      "high": 188.96,
-      "low": 182.74,
-      "close": 182.74,
-      "volume": 66238,
-      "vwap": 186.91
-    },
-    {
-      "timestamp": "2026-08-07",
-      "open": 182.94,
-      "high": 186.6,
-      "low": 182.05,
-      "close": 184.3,
-      "volume": 36773,
-      "vwap": 183.95
-    },
-    {
-      "timestamp": "2026-08-10",
-      "open": 187.32,
-      "high": 198.2,
-      "low": 187.0,
-      "close": 197.67,
-      "volume": 54384,
-      "vwap": 193.51
-    },
-    {
-      "timestamp": "2026-08-11",
-      "open": 199.6,
-      "high": 201.4,
-      "low": 193.89,
-      "close": 194.86,
-      "volume": 52045,
-      "vwap": 198.9
-    },
-    {
-      "timestamp": "2026-08-12",
-      "open": 195.86,
-      "high": 201.47,
-      "low": 189.31,
-      "close": 199.9,
-      "volume": 93590,
-      "vwap": 194.18
-    },
-    {
-      "timestamp": "2026-08-13",
-      "open": 196.9,
-      "high": 201.17,
-      "low": 192.1,
-      "close": 195.59,
-      "volume": 67749,
-      "vwap": 197.63
-    },
-    {
-      "timestamp": "2026-08-14",
-      "open": 199.68,
-      "high": 200.99,
-      "low": 193.0,
-      "close": 200.98,
-      "volume": 44549,
-      "vwap": 197.59
-    },
-    {
-      "timestamp": "2026-08-17",
-      "open": 201.8,
-      "high": 227.63,
-      "low": 201.29,
-      "close": 210.6,
-      "volume": 216167,
-      "vwap": 217.9
-    },
-    {
-      "timestamp": "2026-08-18",
-      "open": 207.44,
-      "high": 214.6,
-      "low": 199.63,
-      "close": 212.71,
-      "volume": 147016,
-      "vwap": 208.15
-    },
-    {
-      "timestamp": "2026-08-19",
-      "open": 214.83,
-      "high": 220.45,
-      "low": 210.18,
-      "close": 213.34,
-      "volume": 138867,
-      "vwap": 214.42
-    },
-    {
-      "timestamp": "2026-08-20",
-      "open": 213.68,
-      "high": 218.9,
-      "low": 212.08,
-      "close": 213.97,
-      "volume": 85763,
-      "vwap": 215.68
-    },
-    {
-      "timestamp": "2026-08-21",
-      "open": 211.87,
-      "high": 216.0,
-      "low": 210.02,
-      "close": 212.65,
-      "volume": 68642,
-      "vwap": 213.05
-    },
-    {
-      "timestamp": "2026-08-24",
-      "open": 209.16,
-      "high": 211.94,
-      "low": 204.31,
-      "close": 206.97,
-      "volume": 100271,
-      "vwap": 207.92
-    },
-    {
-      "timestamp": "2026-08-25",
-      "open": 204.79,
-      "high": 214.99,
-      "low": 198.47,
-      "close": 207.11,
-      "volume": 73240,
-      "vwap": 204.18
-    },
-    {
-      "timestamp": "2026-08-26",
-      "open": 202.41,
-      "high": 213.15,
-      "low": 202.29,
-      "close": 208.79,
-      "volume": 122236,
-      "vwap": 210.04
-    },
-    {
-      "timestamp": "2026-08-27",
-      "open": 209.11,
-      "high": 211.97,
-      "low": 204.43,
-      "close": 210.49,
-      "volume": 82906,
-      "vwap": 207.69
-    },
-    {
-      "timestamp": "2026-08-28",
-      "open": 206.34,
-      "high": 210.38,
-      "low": 203.2,
-      "close": 209.7,
-      "volume": 161314,
-      "vwap": 207.58
-    },
-    {
-      "timestamp": "2026-08-31",
-      "open": 215.83,
-      "high": 215.83,
-      "low": 209.72,
-      "close": 211.08,
-      "volume": 170295,
-      "vwap": 212.16
-    },
-    {
-      "timestamp": "2026-09-01",
-      "open": 213.4,
-      "high": 219.9,
-      "low": 210.08,
-      "close": 217.84,
-      "volume": 204586,
-      "vwap": 216.42
-    },
-    {
-      "timestamp": "2026-09-02",
-      "open": 215.66,
-      "high": 223.55,
-      "low": 215.01,
-      "close": 216.04,
-      "volume": 75761,
-      "vwap": 218.41
-    },
-    {
-      "timestamp": "2026-09-03",
-      "open": 216.04,
-      "high": 220.99,
-      "low": 212.57,
-      "close": 215.35,
-      "volume": 74841,
-      "vwap": 216.73
-    },
-    {
-      "timestamp": "2026-09-04",
-      "open": 215.01,
-      "high": 217.51,
-      "low": 209.04,
-      "close": 217.35,
-      "volume": 74803,
-      "vwap": 213.71
-    },
-    {
-      "timestamp": "2026-09-08",
-      "open": 217.35,
-      "high": 222.52,
-      "low": 210.47,
-      "close": 215.52,
-      "volume": 170842,
-      "vwap": 215.93
-    },
-    {
-      "timestamp": "2026-09-09",
-      "open": 218.65,
-      "high": 219.35,
-      "low": 214.01,
-      "close": 214.89,
-      "volume": 75298,
-      "vwap": 216.92
-    },
-    {
-      "timestamp": "2026-09-10",
-      "open": 217.9,
-      "high": 217.91,
-      "low": 212.49,
-      "close": 214.51,
-      "volume": 92229,
-      "vwap": 214.57
-    },
-    {
-      "timestamp": "2026-09-11",
-      "open": 211.29,
-      "high": 214.34,
-      "low": 209.22,
-      "close": 211.11,
-      "volume": 51037,
-      "vwap": 211.36
-    },
-    {
-      "timestamp": "2026-09-14",
-      "open": 212.42,
-      "high": 215.92,
-      "low": 210.38,
-      "close": 210.89,
-      "volume": 58628,
-      "vwap": 213.18
-    },
-    {
-      "timestamp": "2026-09-15",
-      "open": 209.52,
-      "high": 218.0,
-      "low": 209.52,
-      "close": 213.4,
-      "volume": 94682,
-      "vwap": 214.27
-    },
-    {
-      "timestamp": "2026-09-16",
-      "open": 210.25,
-      "high": 210.49,
-      "low": 205.52,
-      "close": 207.92,
-      "volume": 55445,
-      "vwap": 208.54
-    },
-    {
-      "timestamp": "2026-09-17",
-      "open": 208.99,
-      "high": 212.23,
-      "low": 206.66,
-      "close": 212.23,
-      "volume": 76671,
-      "vwap": 209.62
-    },
-    {
-      "timestamp": "2026-09-18",
-      "open": 211.17,
-      "high": 215.28,
-      "low": 208.24,
-      "close": 211.21,
-      "volume": 93252,
-      "vwap": 212.36
-    },
-    {
-      "timestamp": "2026-09-21",
-      "open": 209.75,
-      "high": 211.0,
-      "low": 207.1,
-      "close": 208.49,
-      "volume": 93001,
-      "vwap": 209.02
-    },
-    {
-      "timestamp": "2026-09-22",
-      "open": 207.4,
-      "high": 207.4,
-      "low": 199.24,
-      "close": 199.35,
-      "volume": 167974,
-      "vwap": 203.77
-    },
-    {
-      "timestamp": "2026-09-23",
-      "open": 202.34,
-      "high": 202.34,
-      "low": 192.91,
-      "close": 196.67,
-      "volume": 179185,
-      "vwap": 197.73
-    },
-    {
-      "timestamp": "2026-09-24",
-      "open": 201.23,
-      "high": 214.26,
-      "low": 200.63,
-      "close": 210.85,
-      "volume": 160717,
-      "vwap": 208.75
-    },
-    {
-      "timestamp": "2026-09-25",
-      "open": 209.08,
-      "high": 211.78,
-      "low": 205.0,
-      "close": 208.67,
-      "volume": 88452,
-      "vwap": 209.05
-    },
-    {
-      "timestamp": "2026-09-28",
-      "open": 209.35,
-      "high": 209.43,
-      "low": 204.72,
-      "close": 206.78,
-      "volume": 50204,
-      "vwap": 207.75
-    },
-    {
-      "timestamp": "2026-09-29",
-      "open": 204.59,
-      "high": 205.06,
-      "low": 199.54,
-      "close": 199.54,
-      "volume": 36079,
-      "vwap": 202.55
-    },
-    {
-      "timestamp": "2026-09-30",
-      "open": 199.78,
-      "high": 202.0,
-      "low": 197.5,
-      "close": 197.5,
-      "volume": 38978,
-      "vwap": 199.86
-    },
-    {
-      "timestamp": "2026-10-01",
-      "open": 198.11,
-      "high": 203.88,
-      "low": 197.91,
-      "close": 201.42,
-      "volume": 46456,
-      "vwap": 201.87
-    },
-    {
-      "timestamp": "2026-10-02",
-      "open": 199.17,
-      "high": 208.58,
-      "low": 199.17,
-      "close": 204.66,
-      "volume": 35478,
-      "vwap": 204.84
-    },
-    {
-      "timestamp": "2026-10-05",
-      "open": 203.65,
-      "high": 210.06,
-      "low": 200.53,
-      "close": 209.67,
-      "volume": 55993,
-      "vwap": 207.32
-    },
-    {
-      "timestamp": "2026-10-06",
-      "open": 207.3,
-      "high": 212.7,
-      "low": 206.75,
-      "close": 210.25,
-      "volume": 130203,
-      "vwap": 210.16
-    },
-    {
-      "timestamp": "2026-10-07",
-      "open": 208.32,
-      "high": 213.14,
-      "low": 206.8,
-      "close": 209.57,
-      "volume": 63000,
-      "vwap": 210.08
-    },
-    {
-      "timestamp": "2026-10-08",
-      "open": 211.0,
-      "high": 214.06,
-      "low": 207.52,
-      "close": 211.5,
-      "volume": 84995,
-      "vwap": 210.79
-    },
-    {
-      "timestamp": "2026-10-09",
-      "open": 213.65,
-      "high": 218.7,
-      "low": 212.89,
-      "close": 214.87,
-      "volume": 56893,
-      "vwap": 215.78
-    },
-    {
-      "timestamp": "2026-10-12",
-      "open": 215.47,
-      "high": 217.7,
-      "low": 213.36,
-      "close": 217.25,
-      "volume": 64247,
-      "vwap": 216.1
-    },
-    {
-      "timestamp": "2026-10-13",
-      "open": 217.81,
-      "high": 221.79,
-      "low": 217.81,
-      "close": 219.15,
-      "volume": 49015,
-      "vwap": 219.62
-    },
-    {
-      "timestamp": "2026-10-14",
-      "open": 216.9,
-      "high": 217.23,
-      "low": 212.55,
-      "close": 212.55,
-      "volume": 50600,
-      "vwap": 214.79
-    },
-    {
-      "timestamp": "2026-10-15",
-      "open": 214.27,
-      "high": 214.45,
-      "low": 202.42,
-      "close": 203.91,
-      "volume": 46340,
-      "vwap": 207.92
-    },
-    {
-      "timestamp": "2026-10-16",
-      "open": 204.2,
-      "high": 208.0,
-      "low": 203.97,
-      "close": 206.93,
-      "volume": 66788,
-      "vwap": 206.03
-    },
-    {
-      "timestamp": "2026-10-19",
-      "open": 206.96,
-      "high": 209.1,
-      "low": 204.46,
-      "close": 208.88,
-      "volume": 31604,
-      "vwap": 207.51
-    },
-    {
-      "timestamp": "2026-10-20",
-      "open": 208.11,
-      "high": 209.14,
-      "low": 205.63,
-      "close": 208.86,
-      "volume": 30792,
-      "vwap": 208.23
-    },
-    {
-      "timestamp": "2026-10-21",
-      "open": 207.65,
-      "high": 209.32,
-      "low": 204.47,
-      "close": 205.85,
-      "volume": 37201,
-      "vwap": 206.86
-    },
-    {
-      "timestamp": "2026-10-22",
-      "open": 206.39,
-      "high": 206.98,
-      "low": 198.32,
-      "close": 202.12,
-      "volume": 63081,
-      "vwap": 202.51
-    },
-    {
-      "timestamp": "2026-10-23",
-      "open": 202.2,
-      "high": 215.86,
-      "low": 202.2,
-      "close": 215.75,
-      "volume": 58000,
-      "vwap": 210.19
-    },
-    {
-      "timestamp": "2026-10-26",
-      "open": 213.0,
-      "high": 219.04,
-      "low": 211.68,
-      "close": 218.17,
-      "volume": 56259,
-      "vwap": 216.74
-    },
-    {
-      "timestamp": "2026-10-27",
-      "open": 216.33,
-      "high": 220.5,
-      "low": 216.33,
-      "close": 220.43,
-      "volume": 46718,
-      "vwap": 218.95
-    },
-    {
-      "timestamp": "2026-10-28",
-      "open": 224.96,
-      "high": 227.27,
-      "low": 223.0,
-      "close": 227.27,
-      "volume": 43564,
-      "vwap": 224.85
-    },
-    {
-      "timestamp": "2026-10-29",
-      "open": 226.02,
-      "high": 228.73,
-      "low": 222.97,
-      "close": 227.37,
-      "volume": 45193,
-      "vwap": 226.16
-    },
-    {
-      "timestamp": "2026-10-30",
-      "open": 225.8,
-      "high": 229.38,
-      "low": 225.18,
-      "close": 228.33,
-      "volume": 30565,
-      "vwap": 227.05
-    },
-    {
-      "timestamp": "2026-11-02",
-      "open": 222.6,
-      "high": 222.6,
-      "low": 202.23,
-      "close": 202.23,
-      "volume": 34660,
-      "vwap": 213.68
-    },
-    {
-      "timestamp": "2026-11-03",
-      "open": 202.81,
-      "high": 205.5,
-      "low": 198.44,
-      "close": 199.92,
-      "volume": 47928,
-      "vwap": 201.88
-    },
-    {
-      "timestamp": "2026-11-04",
-      "open": 200.19,
-      "high": 200.19,
-      "low": 189.03,
-      "close": 190.09,
-      "volume": 55420,
-      "vwap": 193.3
-    },
-    {
-      "timestamp": "2026-11-05",
-      "open": 193.69,
-      "high": 193.69,
-      "low": 180.84,
-      "close": 180.84,
-      "volume": 42947,
-      "vwap": 186.29
-    },
-    {
-      "timestamp": "2026-11-06",
-      "open": 180.47,
-      "high": 188.73,
-      "low": 180.3,
-      "close": 185.64,
-      "volume": 50620,
-      "vwap": 186.06
-    },
-    {
-      "timestamp": "2026-11-09",
-      "open": 185.48,
-      "high": 190.82,
-      "low": 184.63,
-      "close": 186.7,
-      "volume": 32654,
-      "vwap": 187.37
-    },
-    {
-      "timestamp": "2026-11-10",
-      "open": 186.41,
-      "high": 197.12,
-      "low": 183.61,
-      "close": 188.14,
-      "volume": 48626,
-      "vwap": 187.38
-    },
-    {
-      "timestamp": "2026-11-11",
-      "open": 188.43,
-      "high": 192.53,
-      "low": 188.43,
-      "close": 192.52,
-      "volume": 41829,
-      "vwap": 191.1
-    },
-    {
-      "timestamp": "2026-11-12",
-      "open": 191.38,
-      "high": 195.55,
-      "low": 189.59,
-      "close": 191.82,
-      "volume": 32579,
-      "vwap": 192.96
-    },
-    {
-      "timestamp": "2026-11-13",
-      "open": 196.58,
-      "high": 196.99,
-      "low": 190.41,
-      "close": 195.07,
-      "volume": 45136,
-      "vwap": 193.75
-    },
-    {
-      "timestamp": "2026-11-16",
-      "open": 191.73,
-      "high": 192.17,
-      "low": 187.68,
-      "close": 188.76,
-      "volume": 28020,
-      "vwap": 190.01
-    },
-    {
-      "timestamp": "2026-11-17",
-      "open": 201.49,
-      "high": 221.56,
-      "low": 197.41,
-      "close": 220.72,
-      "volume": 71524,
-      "vwap": 206.26
-    },
-    {
-      "timestamp": "2026-11-18",
-      "open": 219.19,
-      "high": 223.12,
-      "low": 210.63,
-      "close": 220.43,
-      "volume": 98522,
-      "vwap": 216.96
-    },
-    {
-      "timestamp": "2026-11-19",
-      "open": 230.29,
-      "high": 230.29,
-      "low": 210.9,
-      "close": 214.52,
-      "volume": 84076,
-      "vwap": 218.6
-    },
-    {
-      "timestamp": "2026-11-20",
-      "open": 217.57,
-      "high": 221.33,
-      "low": 211.98,
-      "close": 214.21,
-      "volume": 75691,
-      "vwap": 215.13
-    },
-    {
-      "timestamp": "2026-11-23",
-      "open": 212.19,
-      "high": 218.86,
-      "low": 212.19,
-      "close": 218.86,
-      "volume": 90839,
-      "vwap": 215.5
-    },
-    {
-      "timestamp": "2026-11-24",
-      "open": 218.33,
-      "high": 221.48,
-      "low": 213.8,
-      "close": 217.7,
-      "volume": 84886,
-      "vwap": 217.85
-    },
-    {
-      "timestamp": "2026-11-25",
-      "open": 212.71,
-      "high": 227.21,
-      "low": 212.71,
-      "close": 225.6,
-      "volume": 103863,
-      "vwap": 222.18
-    },
-    {
-      "timestamp": "2026-11-27",
-      "open": 230.35,
-      "high": 237.29,
-      "low": 230.35,
-      "close": 233.46,
-      "volume": 67609,
-      "vwap": 234.01
-    },
-    {
-      "timestamp": "2026-11-30",
-      "open": 235.96,
-      "high": 240.5,
-      "low": 230.77,
-      "close": 233.42,
-      "volume": 75020,
-      "vwap": 234.27
-    },
-    {
-      "timestamp": "2026-12-01",
-      "open": 240.33,
-      "high": 244.83,
-      "low": 235.7,
-      "close": 243.82,
-      "volume": 86400,
-      "vwap": 240.54
-    },
-    {
-      "timestamp": "2026-12-02",
-      "open": 244.57,
-      "high": 257.12,
-      "low": 244.57,
-      "close": 248.75,
-      "volume": 94881,
-      "vwap": 251.17
-    },
-    {
-      "timestamp": "2026-12-03",
-      "open": 238.95,
-      "high": 248.08,
-      "low": 238.95,
-      "close": 248.08,
-      "volume": 105778,
-      "vwap": 243.51
+      "open": 98.8,
+      "high": 104.84,
+      "low": 98.73,
+      "close": 103.56,
+      "volume": 411216,
+      "vwap": 103.5
     }
   ],
   "PSN": [
@@ -234839,12 +230407,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 56.58,
-      "high": 60.34,
-      "low": 56.58,
-      "close": 58.27,
-      "volume": 1185386,
-      "vwap": 59.21
+      "open": 56.93,
+      "high": 60.38,
+      "low": 56.13,
+      "close": 58.28,
+      "volume": 1185490,
+      "vwap": 59.02
     }
   ],
   "PVH": [
@@ -237055,12 +232623,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 94.41,
-      "high": 100.19,
-      "low": 89.56,
-      "close": 100.1,
-      "volume": 1263585,
-      "vwap": 96.45
+      "open": 94.5,
+      "high": 100.55,
+      "low": 89.39,
+      "close": 100.11,
+      "volume": 1264302,
+      "vwap": 97.07
     }
   ],
   "QNT": [
@@ -238200,12 +233768,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 49.75,
-      "high": 57.17,
-      "low": 46.94,
-      "close": 56.09,
-      "volume": 12158508,
-      "vwap": 53.98
+      "open": 48.22,
+      "high": 57.23,
+      "low": 46.9,
+      "close": 56.15,
+      "volume": 12225321,
+      "vwap": 53.32
     }
   ],
   "RAMP": [
@@ -242425,12 +237993,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 523.85,
-      "high": 528.6,
-      "low": 522.62,
-      "close": 522.62,
-      "volume": 181205,
-      "vwap": 525.57
+      "open": 518.81,
+      "high": 529.07,
+      "low": 518.71,
+      "close": 522.85,
+      "volume": 181214,
+      "vwap": 524.53
     }
   ],
   "RBRK": [
@@ -244641,12 +240209,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 106.5,
-      "high": 120.44,
-      "low": 106.5,
-      "close": 118.75,
-      "volume": 6986898,
-      "vwap": 116.57
+      "open": 106.54,
+      "high": 120.48,
+      "low": 105.8,
+      "close": 118.74,
+      "volume": 7043249,
+      "vwap": 116.24
     }
   ],
   "RCI": [
@@ -246857,11 +242425,11 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 35.37,
-      "high": 35.37,
-      "low": 34.84,
-      "close": 35.14,
-      "volume": 702334,
+      "open": 35.48,
+      "high": 35.48,
+      "low": 34.81,
+      "close": 35.13,
+      "volume": 737094,
       "vwap": 35.13
     }
   ],
@@ -249073,12 +244641,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 39.85,
-      "high": 41.32,
-      "low": 39.45,
-      "close": 40.66,
-      "volume": 732048,
-      "vwap": 40.6
+      "open": 38.94,
+      "high": 41.49,
+      "low": 38.6,
+      "close": 40.7,
+      "volume": 750157,
+      "vwap": 40.54
     }
   ],
   "RKT": [
@@ -251289,12 +246857,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 15.28,
-      "high": 15.36,
-      "low": 14.84,
-      "close": 14.93,
-      "volume": 271524941,
-      "vwap": 15.0
+      "open": 15.25,
+      "high": 15.38,
+      "low": 14.83,
+      "close": 14.9,
+      "volume": 271587501,
+      "vwap": 14.92
     }
   ],
   "RLI": [
@@ -253505,12 +249073,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 65.77,
-      "high": 66.22,
+      "open": 66.01,
+      "high": 66.28,
       "low": 65.19,
-      "close": 66.11,
-      "volume": 687294,
-      "vwap": 65.89
+      "close": 66.12,
+      "volume": 687295,
+      "vwap": 65.93
     }
   ],
   "RNW": [
@@ -255721,11 +251289,11 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 6.92,
+      "open": 6.91,
       "high": 6.93,
-      "low": 6.9,
+      "low": 6.89,
       "close": 6.93,
-      "volume": 1608991,
+      "volume": 1608993,
       "vwap": 6.92
     }
   ],
@@ -257937,12 +253505,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 46.84,
-      "high": 47.63,
-      "low": 46.0,
+      "open": 46.93,
+      "high": 47.64,
+      "low": 45.97,
       "close": 47.19,
-      "volume": 8259686,
-      "vwap": 47.02
+      "volume": 8260569,
+      "vwap": 47.06
     }
   ],
   "RSKD": [
@@ -260153,11 +255721,11 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 10.55,
-      "high": 10.55,
-      "low": 10.11,
-      "close": 10.21,
-      "volume": 2183969,
+      "open": 10.6,
+      "high": 10.6,
+      "low": 10.1,
+      "close": 10.2,
+      "volume": 2184758,
       "vwap": 10.28
     }
   ],
@@ -262373,7 +257941,7 @@
       "high": 29.68,
       "low": 29.02,
       "close": 29.61,
-      "volume": 3470529,
+      "volume": 3541536,
       "vwap": 29.5
     }
   ],
@@ -264585,12 +260153,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 27.0,
+      "open": 27.17,
       "high": 27.66,
-      "low": 26.49,
-      "close": 26.56,
-      "volume": 24614252,
-      "vwap": 26.98
+      "low": 26.45,
+      "close": 26.58,
+      "volume": 25333751,
+      "vwap": 27.42
     }
   ],
   "SAIL": [
@@ -266801,12 +262369,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 24.98,
+      "open": 24.81,
       "high": 27.86,
-      "low": 24.59,
-      "close": 27.45,
-      "volume": 10168631,
-      "vwap": 26.79
+      "low": 24.53,
+      "close": 27.46,
+      "volume": 10190579,
+      "vwap": 26.71
     }
   ],
   "SKWD": [
@@ -269017,12 +264585,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 61.98,
-      "high": 62.39,
-      "low": 61.6,
-      "close": 62.38,
-      "volume": 221970,
-      "vwap": 62.1
+      "open": 62.04,
+      "high": 63.0,
+      "low": 61.27,
+      "close": 62.36,
+      "volume": 222025,
+      "vwap": 62.21
     }
   ],
   "SMMT": [
@@ -271233,12 +266801,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 27.43,
-      "high": 28.75,
-      "low": 26.16,
-      "close": 28.33,
-      "volume": 14680091,
-      "vwap": 28.11
+      "open": 27.3,
+      "high": 28.77,
+      "low": 26.1,
+      "close": 28.32,
+      "volume": 14720823,
+      "vwap": 27.92
     }
   ],
   "SN": [
@@ -273449,12 +269017,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 252.49,
-      "high": 258.91,
-      "low": 251.44,
-      "close": 257.87,
-      "volume": 1900392,
-      "vwap": 256.72
+      "open": 251.27,
+      "high": 258.98,
+      "low": 250.82,
+      "close": 257.99,
+      "volume": 1901030,
+      "vwap": 256.38
     }
   ],
   "SPG": [
@@ -275665,12 +271233,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 230.38,
+      "open": 229.53,
       "high": 230.84,
-      "low": 228.51,
-      "close": 230.42,
-      "volume": 1181705,
-      "vwap": 229.83
+      "low": 228.25,
+      "close": 230.54,
+      "volume": 1181721,
+      "vwap": 230.07
     }
   ],
   "SRZN": [
@@ -277881,12 +273449,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 33.87,
-      "high": 35.62,
-      "low": 33.87,
-      "close": 34.64,
-      "volume": 201247,
-      "vwap": 34.92
+      "open": 33.33,
+      "high": 35.7,
+      "low": 32.85,
+      "close": 34.63,
+      "volume": 201248,
+      "vwap": 34.77
     }
   ],
   "STN": [
@@ -280097,12 +275665,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 90.4,
-      "high": 91.3,
-      "low": 90.31,
-      "close": 90.88,
-      "volume": 212229,
-      "vwap": 90.93
+      "open": 89.96,
+      "high": 91.48,
+      "low": 89.96,
+      "close": 90.97,
+      "volume": 217625,
+      "vwap": 90.94
     }
   ],
   "SWIM": [
@@ -282313,12 +277881,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 8.71,
-      "high": 8.87,
-      "low": 8.68,
-      "close": 8.75,
-      "volume": 1610409,
-      "vwap": 8.76
+      "open": 8.68,
+      "high": 8.88,
+      "low": 8.46,
+      "close": 8.74,
+      "volume": 1610430,
+      "vwap": 8.77
     }
   ],
   "TAC": [
@@ -284529,12 +280097,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 15.13,
-      "high": 15.64,
+      "open": 15.2,
+      "high": 15.67,
       "low": 14.52,
-      "close": 14.88,
-      "volume": 2462648,
-      "vwap": 14.74
+      "close": 14.89,
+      "volume": 3215084,
+      "vwap": 14.81
     }
   ],
   "TECH": [
@@ -288944,11 +284512,11 @@
     {
       "timestamp": "2026-12-03",
       "open": 51.15,
-      "high": 56.77,
-      "low": 51.03,
-      "close": 55.9,
-      "volume": 7832866,
-      "vwap": 54.95
+      "high": 56.79,
+      "low": 51.0,
+      "close": 55.97,
+      "volume": 7841814,
+      "vwap": 55.01
     }
   ],
   "TGLS": [
@@ -291159,12 +286727,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 54.69,
-      "high": 56.29,
-      "low": 54.69,
-      "close": 56.11,
-      "volume": 851464,
-      "vwap": 55.82
+      "open": 54.7,
+      "high": 56.31,
+      "low": 53.91,
+      "close": 56.09,
+      "volume": 851497,
+      "vwap": 55.83
     }
   ],
   "TGT": [
@@ -293375,12 +288943,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 173.92,
-      "high": 178.35,
-      "low": 173.92,
-      "close": 175.99,
-      "volume": 2895904,
-      "vwap": 176.59
+      "open": 174.12,
+      "high": 178.41,
+      "low": 173.25,
+      "close": 175.95,
+      "volume": 2897063,
+      "vwap": 176.42
     }
   ],
   "TGTX": [
@@ -295591,12 +291159,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 69.84,
-      "high": 71.34,
-      "low": 69.62,
-      "close": 70.44,
-      "volume": 1169453,
-      "vwap": 70.43
+      "open": 70.0,
+      "high": 71.37,
+      "low": 69.38,
+      "close": 70.48,
+      "volume": 1169960,
+      "vwap": 70.4
     }
   ],
   "TNGX": [
@@ -297807,12 +293375,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 26.47,
-      "high": 27.39,
-      "low": 26.18,
-      "close": 27.11,
-      "volume": 4636060,
-      "vwap": 26.97
+      "open": 26.43,
+      "high": 27.4,
+      "low": 26.11,
+      "close": 27.09,
+      "volume": 4636155,
+      "vwap": 26.93
     }
   ],
   "TRGP": [
@@ -300023,12 +295591,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 307.47,
-      "high": 308.37,
-      "low": 302.49,
-      "close": 303.04,
-      "volume": 1216990,
-      "vwap": 305.83
+      "open": 305.09,
+      "high": 308.96,
+      "low": 302.45,
+      "close": 303.1,
+      "volume": 1230446,
+      "vwap": 305.06
     }
   ],
   "TRNO": [
@@ -302239,12 +297807,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 64.79,
-      "high": 65.23,
-      "low": 64.42,
-      "close": 65.19,
-      "volume": 597607,
-      "vwap": 64.85
+      "open": 64.73,
+      "high": 65.26,
+      "low": 64.4,
+      "close": 65.18,
+      "volume": 597609,
+      "vwap": 64.97
     }
   ],
   "TRP": [
@@ -304455,12 +300023,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 66.88,
-      "high": 67.55,
+      "open": 66.8,
+      "high": 67.56,
       "low": 66.61,
-      "close": 66.68,
-      "volume": 1549171,
-      "vwap": 66.94
+      "close": 66.66,
+      "volume": 2061962,
+      "vwap": 66.85
     }
   ],
   "TU": [
@@ -306671,12 +302239,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 10.27,
-      "high": 10.31,
+      "open": 10.3,
+      "high": 10.33,
       "low": 9.96,
-      "close": 10.0,
-      "volume": 7324703,
-      "vwap": 10.04
+      "close": 10.01,
+      "volume": 7606140,
+      "vwap": 10.05
     }
   ],
   "UDR": [
@@ -308887,12 +304455,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 36.77,
+      "open": 36.69,
       "high": 37.1,
       "low": 36.56,
-      "close": 37.06,
-      "volume": 6219004,
-      "vwap": 36.81
+      "close": 37.07,
+      "volume": 6291060,
+      "vwap": 36.85
     }
   ],
   "UTZ": [
@@ -313238,12 +308806,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 49.31,
-      "high": 50.02,
-      "low": 49.31,
-      "close": 49.98,
-      "volume": 9614430,
-      "vwap": 49.72
+      "open": 49.36,
+      "high": 50.03,
+      "low": 49.28,
+      "close": 50.02,
+      "volume": 9665437,
+      "vwap": 49.74
     }
   ],
   "VRSN": [
@@ -315454,12 +311022,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 331.62,
-      "high": 332.63,
-      "low": 326.21,
-      "close": 326.44,
-      "volume": 813965,
-      "vwap": 328.32
+      "open": 334.07,
+      "high": 335.04,
+      "low": 326.17,
+      "close": 326.59,
+      "volume": 820311,
+      "vwap": 328.06
     }
   ],
   "VSTS": [
@@ -317670,12 +313238,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 16.2,
-      "high": 16.74,
-      "low": 15.83,
-      "close": 16.12,
-      "volume": 2470692,
-      "vwap": 16.27
+      "open": 16.23,
+      "high": 16.75,
+      "low": 15.82,
+      "close": 16.11,
+      "volume": 2470696,
+      "vwap": 16.24
     }
   ],
   "VVV": [
@@ -319886,12 +315454,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 38.37,
-      "high": 39.12,
-      "low": 38.25,
-      "close": 38.83,
-      "volume": 4324761,
-      "vwap": 38.79
+      "open": 38.5,
+      "high": 39.13,
+      "low": 37.97,
+      "close": 38.82,
+      "volume": 4324769,
+      "vwap": 38.74
     }
   ],
   "WM": [
@@ -322102,12 +317670,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 243.04,
+      "open": 242.33,
       "high": 244.07,
       "low": 241.26,
-      "close": 242.13,
-      "volume": 1921303,
-      "vwap": 242.12
+      "close": 242.12,
+      "volume": 1921702,
+      "vwap": 242.13
     }
   ],
   "WMG": [
@@ -324318,12 +319886,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 32.16,
-      "high": 32.59,
+      "open": 32.47,
+      "high": 32.68,
       "low": 32.16,
-      "close": 32.59,
-      "volume": 1702366,
-      "vwap": 32.44
+      "close": 32.6,
+      "volume": 1702368,
+      "vwap": 32.51
     }
   ],
   "WMT": [
@@ -326534,12 +322102,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 125.24,
-      "high": 126.61,
-      "low": 125.09,
-      "close": 126.01,
-      "volume": 14574257,
-      "vwap": 125.91
+      "open": 125.19,
+      "high": 126.63,
+      "low": 125.05,
+      "close": 126.04,
+      "volume": 14914949,
+      "vwap": 125.94
     }
   ],
   "WTW": [
@@ -328750,12 +324318,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 348.15,
-      "high": 353.8,
-      "low": 347.74,
-      "close": 353.4,
-      "volume": 445236,
-      "vwap": 350.52
+      "open": 348.25,
+      "high": 353.94,
+      "low": 347.7,
+      "close": 353.24,
+      "volume": 445239,
+      "vwap": 351.4
     }
   ],
   "WWD": [
@@ -330966,12 +326534,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 366.46,
-      "high": 373.51,
-      "low": 365.82,
-      "close": 372.13,
-      "volume": 647983,
-      "vwap": 371.66
+      "open": 366.96,
+      "high": 373.69,
+      "low": 362.68,
+      "close": 372.25,
+      "volume": 691902,
+      "vwap": 371.7
     }
   ],
   "XHR": [
@@ -333182,11 +328750,11 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 22.26,
+      "open": 22.39,
       "high": 22.57,
       "low": 22.26,
       "close": 22.46,
-      "volume": 714619,
+      "volume": 714680,
       "vwap": 22.44
     }
   ],
@@ -335398,12 +330966,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 42.74,
-      "high": 42.74,
-      "low": 40.62,
-      "close": 40.96,
-      "volume": 1053674,
-      "vwap": 41.14
+      "open": 43.01,
+      "high": 43.29,
+      "low": 40.5,
+      "close": 40.94,
+      "volume": 1061920,
+      "vwap": 41.12
     }
   ],
   "ZIM": [
@@ -337614,12 +333182,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 30.77,
-      "high": 30.81,
-      "low": 30.54,
-      "close": 30.79,
-      "volume": 1176291,
-      "vwap": 30.71
+      "open": 30.8,
+      "high": 30.87,
+      "low": 30.53,
+      "close": 30.8,
+      "volume": 1178550,
+      "vwap": 30.73
     }
   ],
   "ZS": [
@@ -339830,12 +335398,12 @@
     },
     {
       "timestamp": "2026-12-03",
-      "open": 293.31,
-      "high": 309.39,
-      "low": 290.43,
-      "close": 302.64,
-      "volume": 6930768,
-      "vwap": 302.64
+      "open": 289.3,
+      "high": 309.58,
+      "low": 288.1,
+      "close": 302.75,
+      "volume": 6959318,
+      "vwap": 301.58
     }
   ]
 }
