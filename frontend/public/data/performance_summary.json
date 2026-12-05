@@ -1,32 +1,32 @@
 {
-  "total_signals": 1563,
+  "total_signals": 1598,
   "horizon_5d": {
-    "count": 1305,
+    "count": 1306,
     "win_rate": 50.1,
     "avg_return": -0.43,
     "max_return": 57.14,
     "min_return": -58.38
   },
   "horizon_10d": {
-    "count": 1224,
-    "win_rate": 44.4,
-    "avg_return": -1.98,
+    "count": 1236,
+    "win_rate": 44.7,
+    "avg_return": -1.92,
     "max_return": 62.36,
     "min_return": -82.62
   },
   "horizon_20d": {
-    "count": 851,
-    "win_rate": 44.3,
-    "avg_return": -2.15,
+    "count": 945,
+    "win_rate": 45.4,
+    "avg_return": -1.91,
     "max_return": 67.86,
     "min_return": -77.31
   },
   "signal_activity": {
-    "as_of": "2026-12-03",
-    "today_count": 46,
-    "avg_per_signal_day_30d": 42.9
+    "as_of": "2026-12-04",
+    "today_count": 35,
+    "avg_per_signal_day_30d": 41.6
   },
-  "avg_breakout_gain_pct": 7.29,
+  "avg_breakout_gain_pct": 7.35,
   "setups": {
     "Momentum Breakdown": {
       "signal_count": 1,
@@ -59,35 +59,35 @@
       }
     },
     "Momentum Breakout": {
-      "signal_count": 1562,
+      "signal_count": 1597,
       "horizon_5d": {
-        "count": 1305,
+        "count": 1306,
         "win_rate": 50.1,
         "avg_return": -0.43,
         "max_return": 57.14,
         "min_return": -58.38
       },
       "horizon_10d": {
-        "count": 1224,
-        "win_rate": 44.4,
-        "avg_return": -1.98,
+        "count": 1236,
+        "win_rate": 44.7,
+        "avg_return": -1.92,
         "max_return": 62.36,
         "min_return": -82.62
       },
       "horizon_20d": {
-        "count": 851,
-        "win_rate": 44.3,
-        "avg_return": -2.15,
+        "count": 945,
+        "win_rate": 45.4,
+        "avg_return": -1.91,
         "max_return": 67.86,
         "min_return": -77.31
       },
-      "avg_gain_pct": 7.29,
+      "avg_gain_pct": 7.35,
       "signal_activity": {
-        "as_of": "2026-12-03",
-        "today_count": 46,
-        "avg_per_signal_day_30d": 42.9
+        "as_of": "2026-12-04",
+        "today_count": 35,
+        "avg_per_signal_day_30d": 41.6
       }
     }
   },
-  "generated_at": "2026-12-04T11:14:47.618193+00:00"
+  "generated_at": "2026-12-05T04:30:39.883604+00:00"
 }
