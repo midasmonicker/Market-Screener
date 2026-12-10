@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T07:45:44.363710+00:00",
+  "generated_at": "2026-12-10T11:26:27.830290+00:00",
   "setups": {
     "Momentum Breakdown": {
       "signal_count": 1,
@@ -16,17 +16,17 @@
       "median_max_drawdown": -3.75
     },
     "Momentum Breakout": {
-      "signal_count": 1464,
+      "signal_count": 1494,
       "completed_5d_count": 1372,
       "hit_rate_5d": 50.4,
       "sample_confidence_5d": "high",
-      "completed_20d_count": 1069,
+      "completed_20d_count": 1104,
       "hit_rate_20d": 45.4,
       "sample_confidence_20d": "high",
       "median_excess_5d": 0.19,
       "avg_excess_5d": 0.13,
-      "median_excess_20d": 2.0,
-      "avg_excess_20d": 1.47,
+      "median_excess_20d": 2.08,
+      "avg_excess_20d": 1.51,
       "median_max_drawdown": -6.25
     }
   }
