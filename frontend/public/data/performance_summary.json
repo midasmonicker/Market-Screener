@@ -1,9 +1,9 @@
 {
-  "total_signals": 1861,
+  "total_signals": 1903,
   "horizon_5d": {
-    "count": 1481,
-    "win_rate": 48.3,
-    "avg_return": -0.57,
+    "count": 1512,
+    "win_rate": 47.8,
+    "avg_return": -0.62,
     "max_return": 57.14,
     "min_return": -58.38
   },
@@ -15,18 +15,18 @@
     "min_return": -82.62
   },
   "horizon_20d": {
-    "count": 1170,
-    "win_rate": 43.9,
-    "avg_return": -2.06,
+    "count": 1182,
+    "win_rate": 44.2,
+    "avg_return": -1.96,
     "max_return": 67.86,
     "min_return": -82.62
   },
   "signal_activity": {
-    "as_of": "2026-12-15",
-    "today_count": 36,
-    "avg_per_signal_day_30d": 31.6
+    "as_of": "2026-12-16",
+    "today_count": 42,
+    "avg_per_signal_day_30d": 32.1
   },
-  "avg_breakout_gain_pct": 7.6,
+  "avg_breakout_gain_pct": 7.57,
   "setups": {
     "Momentum Breakdown": {
       "signal_count": 1,
@@ -59,11 +59,11 @@
       }
     },
     "Momentum Breakout": {
-      "signal_count": 1860,
+      "signal_count": 1902,
       "horizon_5d": {
-        "count": 1481,
-        "win_rate": 48.3,
-        "avg_return": -0.57,
+        "count": 1512,
+        "win_rate": 47.8,
+        "avg_return": -0.62,
         "max_return": 57.14,
         "min_return": -58.38
       },
@@ -75,19 +75,19 @@
         "min_return": -82.62
       },
       "horizon_20d": {
-        "count": 1170,
-        "win_rate": 43.9,
-        "avg_return": -2.06,
+        "count": 1182,
+        "win_rate": 44.2,
+        "avg_return": -1.96,
         "max_return": 67.86,
         "min_return": -82.62
       },
-      "avg_gain_pct": 7.6,
+      "avg_gain_pct": 7.57,
       "signal_activity": {
-        "as_of": "2026-12-15",
-        "today_count": 36,
-        "avg_per_signal_day_30d": 31.6
+        "as_of": "2026-12-16",
+        "today_count": 42,
+        "avg_per_signal_day_30d": 32.1
       }
     }
   },
-  "generated_at": "2026-12-16T10:40:28.656596+00:00"
+  "generated_at": "2026-12-17T03:27:33.044583+00:00"
 }
