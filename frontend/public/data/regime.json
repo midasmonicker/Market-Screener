@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "regime": "Caution",
-  "spy_close": 728.7,
-  "spy_sma_200": 736.43,
-  "spy_pct_vs_sma200": -1.05,
-  "pct_universe_above_sma50": 35.5,
-  "universe_breadth_n": 5315,
-  "generated_at": "2026-12-23T03:30:14.771848+00:00"
+  "spy_close": 734.44,
+  "spy_sma_200": 736.72,
+  "spy_pct_vs_sma200": -0.31,
+  "pct_universe_above_sma50": 36.4,
+  "universe_breadth_n": 5318,
+  "generated_at": "2026-12-24T03:36:45.036235+00:00"
 }
