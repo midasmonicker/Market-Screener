@@ -1,6 +1,6 @@
 [
   {
-    "id": 4878,
+    "id": 4882,
     "timestamp": "2026-12-24",
     "symbol": "IRDM",
     "name": "Iridium Communications Inc.",
@@ -79,10 +79,10 @@
     "sector_peer_signal_count": 0,
     "sector_concentration_flag": false,
     "signal_streak": 8,
-    "created_at": "2026-12-25 03:25:26"
+    "created_at": "2026-12-26 02:33:32"
   },
   {
-    "id": 4877,
+    "id": 4881,
     "timestamp": "2026-12-24",
     "symbol": "BIPC",
     "name": "Brookfield Infrastructure Corporation Class A Exchangeable Subordinate Voting Shares",
@@ -161,10 +161,10 @@
     "sector_peer_signal_count": 0,
     "sector_concentration_flag": false,
     "signal_streak": 16,
-    "created_at": "2026-12-25 03:25:26"
+    "created_at": "2026-12-26 02:33:32"
   },
   {
-    "id": 4876,
+    "id": 4880,
     "timestamp": "2026-12-24",
     "symbol": "ATKR",
     "name": "Atkore Inc.",
@@ -260,10 +260,10 @@
     "sector_peer_signal_count": 1,
     "sector_concentration_flag": false,
     "signal_streak": 16,
-    "created_at": "2026-12-25 03:25:26"
+    "created_at": "2026-12-26 02:33:32"
   },
   {
-    "id": 4879,
+    "id": 4883,
     "timestamp": "2026-12-24",
     "symbol": "VRNS",
     "name": "Varonis Systems, Inc.",
@@ -342,7 +342,7 @@
     "sector_peer_signal_count": 1,
     "sector_concentration_flag": false,
     "signal_streak": 1,
-    "created_at": "2026-12-25 03:25:26"
+    "created_at": "2026-12-26 02:33:32"
   },
   {
     "id": 4871,
@@ -9887,7 +9887,7 @@
     "id": 4670,
     "timestamp": "2026-12-18",
     "symbol": "BEP",
-    "name": "Brookfield Renewable Partners L.P.",
+    "name": "Brookfield Renewable Partners Inc.",
     "sector": "Unknown",
     "primary_exchange": "XNYS",
     "market_cap": 0.0,
@@ -20911,7 +20911,7 @@
     "id": 4616,
     "timestamp": "2026-12-17",
     "symbol": "BEP",
-    "name": "Brookfield Renewable Partners L.P.",
+    "name": "Brookfield Renewable Partners Inc.",
     "sector": "Unknown",
     "primary_exchange": "XNYS",
     "market_cap": 0.0,
