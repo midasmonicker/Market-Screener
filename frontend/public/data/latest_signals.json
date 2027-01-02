@@ -1,6 +1,6 @@
 [
   {
-    "id": 4933,
+    "id": 4942,
     "timestamp": "2026-12-31",
     "symbol": "IRDM",
     "name": "Iridium Communications Inc.",
@@ -79,10 +79,10 @@
     "sector_peer_signal_count": 1,
     "sector_concentration_flag": false,
     "signal_streak": 12,
-    "created_at": "2027-01-01 03:45:42"
+    "created_at": "2027-01-02 02:52:44"
   },
   {
-    "id": 4929,
+    "id": 4937,
     "timestamp": "2026-12-31",
     "symbol": "DV",
     "name": "DoubleVerify Holdings, Inc.",
@@ -161,10 +161,10 @@
     "sector_peer_signal_count": 5,
     "sector_concentration_flag": true,
     "signal_streak": 1,
-    "created_at": "2027-01-01 03:45:42"
+    "created_at": "2027-01-02 02:52:44"
   },
   {
-    "id": 4923,
+    "id": 4938,
     "timestamp": "2026-12-31",
     "symbol": "AES",
     "name": "AES Corporation",
@@ -243,10 +243,10 @@
     "sector_peer_signal_count": 0,
     "sector_concentration_flag": false,
     "signal_streak": 1,
-    "created_at": "2027-01-01 03:45:42"
+    "created_at": "2027-01-02 02:52:44"
   },
   {
-    "id": 4926,
+    "id": 4943,
     "timestamp": "2026-12-31",
     "symbol": "BIPC",
     "name": "Brookfield Infrastructure Corporation Class A Exchangeable Subordinate Voting Shares",
@@ -325,10 +325,10 @@
     "sector_peer_signal_count": 0,
     "sector_concentration_flag": false,
     "signal_streak": 20,
-    "created_at": "2027-01-01 03:45:42"
+    "created_at": "2027-01-02 02:52:44"
   },
   {
-    "id": 4927,
+    "id": 4945,
     "timestamp": "2026-12-31",
     "symbol": "CCC",
     "name": "CCC Intelligent Solutions Holdings Inc. Common Stock",
@@ -346,7 +346,7 @@
     "rvol_basis": "full_day_vs_prior_20d",
     "rvol_label": "RVOL",
     "close_price": 7.76,
-    "rvol": 3.5,
+    "rvol": 3.43,
     "rsi": 65.2,
     "market_regime": "Caution",
     "rs_score": 89.0,
@@ -366,7 +366,7 @@
     "return_20d_pct": null,
     "pct_change_1d": 0.26,
     "atr_pct": 0.35,
-    "avg_dollar_vol_20d": 85444868.0,
+    "avg_dollar_vol_20d": 85173268.0,
     "rs_vs_spy": 24.3,
     "rs_vs_sector": 36.72,
     "dist_to_20d_high_pct": 0.13,
@@ -387,9 +387,9 @@
       "market_class": "NNM"
     },
     "squeeze_risk_caution": false,
-    "composite_score": 43.8,
+    "composite_score": 43.5,
     "score_components": {
-      "rvol_score": 62.6,
+      "rvol_score": 60.9,
       "rs_score_component": 89.0,
       "breakout_proximity_score": 1.1,
       "trend_strength_score": 100.0,
@@ -403,14 +403,14 @@
       "regime_multiplier": 0.7
     },
     "score_direction": "bullish",
-    "rationale": "3.5x average volume, RS 89/100 vs. SPY, approaching its 20-day high, trading above 3/3 key moving averages. Score reduced for a cautious market regime.",
+    "rationale": "3.4x average volume, RS 89/100 vs. SPY, approaching its 20-day high, trading above 3/3 key moving averages. Score reduced for a cautious market regime.",
     "sector_peer_signal_count": 5,
     "sector_concentration_flag": true,
     "signal_streak": 1,
-    "created_at": "2027-01-01 03:45:42"
+    "created_at": "2027-01-02 02:52:44"
   },
   {
-    "id": 4934,
+    "id": 4948,
     "timestamp": "2026-12-31",
     "symbol": "RAMP",
     "name": "LiveRamp Holdings, Inc. Common Stock",
@@ -489,10 +489,10 @@
     "sector_peer_signal_count": 5,
     "sector_concentration_flag": true,
     "signal_streak": 1,
-    "created_at": "2027-01-01 03:45:42"
+    "created_at": "2027-01-02 02:52:44"
   },
   {
-    "id": 4930,
+    "id": 4941,
     "timestamp": "2026-12-31",
     "symbol": "FNKO",
     "name": "Funko, Inc. Class A Common Stock",
@@ -571,10 +571,10 @@
     "sector_peer_signal_count": 2,
     "sector_concentration_flag": true,
     "signal_streak": 1,
-    "created_at": "2027-01-01 03:45:42"
+    "created_at": "2027-01-02 02:52:44"
   },
   {
-    "id": 4932,
+    "id": 4946,
     "timestamp": "2026-12-31",
     "symbol": "HZO",
     "name": "MarineMax, Inc.",
@@ -653,10 +653,10 @@
     "sector_peer_signal_count": 2,
     "sector_concentration_flag": true,
     "signal_streak": 1,
-    "created_at": "2027-01-01 03:45:42"
+    "created_at": "2027-01-02 02:52:44"
   },
   {
-    "id": 4931,
+    "id": 4944,
     "timestamp": "2026-12-31",
     "symbol": "FOXA",
     "name": "Fox Corporation Class A Common Stock",
@@ -694,7 +694,7 @@
     "return_20d_pct": null,
     "pct_change_1d": -0.85,
     "atr_pct": 2.31,
-    "avg_dollar_vol_20d": 367974710.0,
+    "avg_dollar_vol_20d": 367974707.0,
     "rs_vs_spy": 24.1,
     "rs_vs_sector": 14.83,
     "dist_to_20d_high_pct": -0.94,
@@ -735,10 +735,10 @@
     "sector_peer_signal_count": 1,
     "sector_concentration_flag": false,
     "signal_streak": 1,
-    "created_at": "2027-01-01 03:45:42"
+    "created_at": "2027-01-02 02:52:44"
   },
   {
-    "id": 4924,
+    "id": 4940,
     "timestamp": "2026-12-31",
     "symbol": "BMBL",
     "name": "Bumble Inc. Class A Common Stock",
@@ -817,10 +817,10 @@
     "sector_peer_signal_count": 5,
     "sector_concentration_flag": true,
     "signal_streak": 1,
-    "created_at": "2027-01-01 03:45:42"
+    "created_at": "2027-01-02 02:52:44"
   },
   {
-    "id": 4925,
+    "id": 4939,
     "timestamp": "2026-12-31",
     "symbol": "ATKR",
     "name": "Atkore Inc.",
@@ -916,10 +916,10 @@
     "sector_peer_signal_count": 5,
     "sector_concentration_flag": true,
     "signal_streak": 20,
-    "created_at": "2027-01-01 03:45:42"
+    "created_at": "2027-01-02 02:52:44"
   },
   {
-    "id": 4928,
+    "id": 4947,
     "timestamp": "2026-12-31",
     "symbol": "CVX",
     "name": "Chevron Corporation",
@@ -957,7 +957,7 @@
     "return_20d_pct": null,
     "pct_change_1d": 1.29,
     "atr_pct": 1.79,
-    "avg_dollar_vol_20d": 1586221445.0,
+    "avg_dollar_vol_20d": 1586221430.0,
     "rs_vs_spy": 10.45,
     "rs_vs_sector": 4.57,
     "dist_to_20d_high_pct": 0.09,
@@ -998,10 +998,10 @@
     "sector_peer_signal_count": 0,
     "sector_concentration_flag": false,
     "signal_streak": 1,
-    "created_at": "2027-01-01 03:45:42"
+    "created_at": "2027-01-02 02:52:44"
   },
   {
-    "id": 4935,
+    "id": 4949,
     "timestamp": "2026-12-31",
     "symbol": "VRNS",
     "name": "Varonis Systems, Inc.",
@@ -1080,10 +1080,10 @@
     "sector_peer_signal_count": 5,
     "sector_concentration_flag": true,
     "signal_streak": 5,
-    "created_at": "2027-01-01 03:45:42"
+    "created_at": "2027-01-02 02:52:44"
   },
   {
-    "id": 4936,
+    "id": 4950,
     "timestamp": "2026-12-31",
     "symbol": "WEN",
     "name": "The Wendy's Company",
@@ -1162,7 +1162,7 @@
     "sector_peer_signal_count": 2,
     "sector_concentration_flag": true,
     "signal_streak": 1,
-    "created_at": "2027-01-01 03:45:42"
+    "created_at": "2027-01-02 02:52:44"
   },
   {
     "id": 4914,
